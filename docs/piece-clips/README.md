@@ -10,6 +10,7 @@ This folder holds the plan for those clips:
 | [clip-template.md](clip-template.md) | The shot-sheet template for one civ × piece |
 | [civ-kit-template.md](civ-kit-template.md) | The visual and audio kit template for one civ |
 | [pilot/](pilot/) | Full plans for the 4 pilot civs: Britons, Mongols, Aztecs, Japanese |
+| [assets/](assets/README.md) | Asset picks for every pilot piece: models, animations, SFX and VFX, with licences, prices, gaps and accuracy flags |
 
 Once the pilot has been playtested, a `all-civs-matrix.csv` with a one-line concept for every civ and piece (56 × 6) will be added here.
 
@@ -31,6 +32,7 @@ Rules:
 - **Never blocking.** The opponent can select and move a piece at any point. If a new move is input while a clip is still playing, the playing clip jumps to its final pose within 0.2 s and the new clip starts.
 - **Travel doesn't depend on distance.** The travel beat is always 3.0 s, whether the move is 1 square or 7. Animations use a loop-able gait or a single arc that stretches with the path. The knight's L follows its own path (see its base behaviour).
 - **Clocks.** In timed games the clock never waits for a clip.
+- **AI opponent.** The AI's move follows the same rules. Its search starts as soon as the human's move commits, and its move is held back until the human's clip is done. See [Stockfish integration §7](../engine/stockfish-integration.md#7-ai-opponent).
 
 ## 2. Settings
 
@@ -154,4 +156,4 @@ When a civ is added, the work is to make its kit and fill in its records. The en
 3. Greybox the clips in the engine, then playtest a full game in Full, Quick and Neutral modes.
 4. Final art.
 
-Pilot status: civ kits and shot sheets are written for the 4 pilot civs ([pilot/](pilot/)). Next is greyboxing the Britons in the engine (`move` variant, all 6 pieces) and timing a full game.
+Pilot status: civ kits and shot sheets are written for the 4 pilot civs ([pilot/](pilot/)). The **Aztec King**'s three clips are greyboxed in Unity ([Game/](../../Game/README.md)), together with the clip system (records, base behaviours, Full/Quick/Neutral, the `clipsEnabled` flag, interrupts). Next: playtest that greybox, then greybox the remaining pieces and time a full game.

@@ -33,6 +33,10 @@ This is the pilot's **"no horses"** test case. The Knight has to work without ca
 
 ### `aztecs.king`: King, Huey Tlatoani
 
+**Status:** greyboxed in Unity. See `Game/Assets/ChessVR/Runtime/Greybox/AztecKingRecords.cs` and [Game/README.md](../../../Game/README.md). The greybox adds two details the sheet doesn't specify:
+- In a capture, the king stops beside the victim (the bases are 5.2 cm across on 8 cm squares) and takes the square after it has gone.
+- When castling, the canoe's lane runs 7 cm towards its own edge so it can pass the king.
+
 **Concept:** The ruler of Tenochtitlan in a feathered cloak and the turquoise diadem, walking one stately step.
 **Base behaviour:** `king.stride`
 **Reference:** [Aztecs: Historical background, Campaigns (Montezuma)](../../aoe2-de-civilisations.md#aztecs)
