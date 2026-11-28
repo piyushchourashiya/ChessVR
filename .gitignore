@@ -30,3 +30,7 @@ Game/*.VC.db
 Game/*.apk
 Game/*.aab
 Game/crashlytics-build.properties
+
+# Python
+__pycache__/
+*.pyc
