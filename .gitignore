@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# Unity project in Game/ (Unity regenerates all of these)
+Game/[Ll]ibrary/
+Game/[Tt]emp/
+Game/[Oo]bj/
+Game/[Bb]uild/
+Game/[Bb]uilds/
+Game/[Ll]ogs/
+Game/[Uu]ser[Ss]ettings/
+Game/[Mm]emoryCaptures/
+Game/[Rr]ecordings/
+
+# IDE files Unity generates
+Game/.vs/
+Game/.idea/
+Game/.vscode/
+Game/*.csproj
+Game/*.sln
+Game/*.slnx
+Game/*.pidb
+Game/*.svd
+Game/*.pdb
+Game/*.mdb
+Game/*.opendb
+Game/*.VC.db
+
+# Build outputs
+Game/*.apk
+Game/*.aab
+Game/crashlytics-build.properties
