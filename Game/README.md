@@ -58,6 +58,21 @@ From the command line (adjust the Unity path to your install):
   -batchmode -projectPath Game -runTests -testPlatform PlayMode -testResults playmode.xml
 ```
 
+CI runs both suites on every pull request that touches `Game/` (see [.github/workflows/unity-tests.yml](../.github/workflows/unity-tests.yml)). It needs Unity licence secrets in the GitHub repo. Until they are added, the job is skipped with a notice.
+
+## Working with Git
+
+- **Git LFS:** models, textures, audio, video and fonts are stored with Git LFS (see [.gitattributes](../.gitattributes)). Run `brew install git-lfs && git lfs install` once, before you commit your first binary asset.
+- **Purchased packs** go in `Assets/ThirdParty/`, which Git ignores. See [Assets/ThirdParty/README.md](Assets/ThirdParty/README.md).
+- **Merging scenes and prefabs:** `.gitattributes` sends Unity YAML files to Unity's Smart Merge. Register it once in your global Git config (adjust the editor version):
+
+  ```sh
+  git config --global merge.unityyamlmerge.name "Unity SmartMerge"
+  git config --global merge.unityyamlmerge.driver \
+    "'/Applications/Unity/Hub/Editor/6000.0.23f1/Unity.app/Contents/Tools/UnityYAMLMerge' merge -p %O %B %A %A"
+  git config --global merge.unityyamlmerge.recursive binary
+  ```
+
 ## How the code is laid out
 
 ```

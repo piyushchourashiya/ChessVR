@@ -34,3 +34,17 @@ Game/crashlytics-build.properties
 # Python
 __pycache__/
 *.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# Purchased store packs (Fab, Unity Asset Store, ...). Their licences forbid
+# redistribution and this repo is public, so they never get committed.
+# See Game/Assets/ThirdParty/README.md.
+Game/Assets/ThirdParty/*
+!Game/Assets/ThirdParty/README.md
+!Game/Assets/ThirdParty/README.md.meta
