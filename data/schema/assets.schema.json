@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "assets.schema.json",
+  "title": "Asset catalogue: one entry per store listing, keyed by asset id",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["assets"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "assets": {
+      "type": "object",
+      "propertyNames": { "$ref": "defs.schema.json#/$defs/slug" },
+      "additionalProperties": { "$ref": "#/$defs/asset" }
+    }
+  },
+  "$defs": {
+    "asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "name", "seller", "store", "url", "price", "licence", "formats", "specs", "check"],
+      "properties": {
+        "kind": {
+          "enum": ["model", "animation", "sfx", "vfx", "environment", "furniture", "foliage", "texture", "sky",
+                   "ambience", "music", "font", "ui", "icons", "shader", "sdk", "data"]
+        },
+        "name": { "$ref": "defs.schema.json#/$defs/text" },
+        "seller": { "$ref": "defs.schema.json#/$defs/text" },
+        "store": { "$ref": "defs.schema.json#/$defs/text" },
+        "url": { "$ref": "defs.schema.json#/$defs/url" },
+        "price": { "$ref": "defs.schema.json#/$defs/price" },
+        "alt": {
+          "description": "The same asset on other stores.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["store", "url", "price"],
+            "properties": {
+              "store": { "$ref": "defs.schema.json#/$defs/text" },
+              "url": { "$ref": "defs.schema.json#/$defs/url" },
+              "price": { "$ref": "defs.schema.json#/$defs/price" }
+            }
+          }
+        },
+        "licence": { "$ref": "defs.schema.json#/$defs/text" },
+        "formats": { "$ref": "defs.schema.json#/$defs/text" },
+        "specs": { "$ref": "defs.schema.json#/$defs/text" },
+        "check": {
+          "description": "seen = listing read and preview image viewed; listing = listing read only; unverified = the store blocks automated reading, facts from search snippets only.",
+          "enum": ["seen", "listing", "unverified"]
+        }
+      }
+    }
+  }
+}

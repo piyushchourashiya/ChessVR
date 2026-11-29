@@ -1,0 +1,5 @@
+{
+  "$schema": "../schema/pricing.schema.json",
+  "usd_to_inr": 95.0,
+  "note": "Approximate mid-2026 rate, used only for combined estimates. Check the rate when buying."
+}

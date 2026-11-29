@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "piece-picks.schema.json",
+  "title": "Asset picks for each civ × piece",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["pieces"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "pieces": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["civ", "piece", "role", "model", "animation", "sfx", "vfx"],
+        "properties": {
+          "civ": { "$ref": "defs.schema.json#/$defs/slug" },
+          "piece": { "$ref": "defs.schema.json#/$defs/slug" },
+          "role": { "$ref": "defs.schema.json#/$defs/text", "description": "The piece's concept from the shot sheet." },
+          "model": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["status", "top", "runner", "accuracy", "fixes"],
+            "properties": {
+              "status": { "enum": ["pick", "kitbash", "gap"], "description": "pick = ready to buy; kitbash = bought parts plus small custom pieces; gap = nothing accurate exists." },
+              "top": { "$ref": "defs.schema.json#/$defs/refs", "description": "Top picks. Counted in the cost." },
+              "runner": { "$ref": "defs.schema.json#/$defs/refs", "description": "Runner-ups. Not counted in the cost." },
+              "accuracy": { "$ref": "defs.schema.json#/$defs/text" },
+              "fixes": { "$ref": "defs.schema.json#/$defs/texts", "description": "What to change before use." }
+            }
+          },
+          "animation": { "$ref": "#/$defs/block" },
+          "sfx": { "$ref": "#/$defs/block" },
+          "vfx": { "$ref": "#/$defs/block" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "block": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["items", "custom"],
+      "properties": {
+        "items": { "$ref": "defs.schema.json#/$defs/refs" },
+        "custom": { "$ref": "defs.schema.json#/$defs/texts", "description": "Work no asset covers, to be made in-house." }
+      }
+    }
+  }
+}
