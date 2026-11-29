@@ -2,7 +2,8 @@
     "name": "ChessVR.Editor",
     "rootNamespace": "ChessVR.EditorTools",
     "references": [
-        "ChessVR.Runtime"
+        "ChessVR.Clips",
+        "ChessVR.Greybox"
     ],
     "includePlatforms": [
         "Editor"

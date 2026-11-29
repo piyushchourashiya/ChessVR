@@ -1,7 +1,8 @@
 {
-    "name": "ChessVR.Runtime",
-    "rootNamespace": "ChessVR",
+    "name": "ChessVR.Greybox",
+    "rootNamespace": "ChessVR.Greybox",
     "references": [
+        "ChessVR.Clips",
         "Unity.InputSystem"
     ],
     "includePlatforms": [],

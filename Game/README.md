@@ -75,6 +75,17 @@ CI runs both suites on every pull request that touches `Game/` (see [.github/wor
 
 ## How the code is laid out
 
+Each folder is its own assembly (`.asmdef`), so the dependencies only point one way:
+
+```
+ChessVR.Clips      (Runtime/Clips)    no references: the reusable clip system
+ChessVR.Greybox    (Runtime/Greybox)  → Clips, Unity.InputSystem: the test bench
+ChessVR.Editor     (Editor)           → Clips, Greybox
+ChessVR.Tests.*    (Tests/…)          → Clips, Greybox, test runner
+```
+
+The clip system can't reach the greybox. When the real game code arrives (board, chess rules, engine), give it its own assembly that references `ChessVR.Clips` and not `ChessVR.Greybox`, so the test bench never ends up in the shipped game.
+
 ```
 Assets/ChessVR/
   Runtime/Clips/      The clip system. Nothing in it is civ-specific.
