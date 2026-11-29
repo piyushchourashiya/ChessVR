@@ -3,9 +3,9 @@
 A small Python tool that validates ChessVR's asset-pick data and renders the asset docs and the asset board from it.
 
 - **Input:** the JSON in [data/asset-research/](../../data/asset-research/), described in [data/README.md](../../data/README.md).
-- **Output:** the Markdown in [docs/piece-clips/assets/](../../docs/piece-clips/assets/README.md) and [docs/game-assets/](../../docs/game-assets/README.md), and the single-page board [board/chessvr-asset-board.html](board/chessvr-asset-board.html) (open it in a browser; it has a Pieces tab and a World & game tab).
+- **Output:** everything in [docs/asset-picks/](../../docs/asset-picks/): the Markdown for the [pieces](../../docs/asset-picks/pieces/README.md) and [world](../../docs/asset-picks/world/README.md) passes, and `board.html`, a single page with a Pieces tab and a World & game tab that you open in a browser.
 
-The output is generated, so don't edit it by hand. Change the data, rebuild, and commit both. CI runs `check` and fails when they disagree.
+The output is generated (each file starts with a "Generated" comment), so don't edit it by hand. Change the data, rebuild, and commit both. CI runs `check` and fails when they disagree.
 
 ## Setup
 
@@ -73,4 +73,4 @@ ruff check . && ruff format --check . && pytest
 
 ## Research notes
 
-`notes/` holds the research logs, with source URLs, from the two passes (26 and 27 Nov 2026).
+The raw research logs from the two passes (26 and 27 Nov 2026) are in [docs/research/](../../docs/research/).

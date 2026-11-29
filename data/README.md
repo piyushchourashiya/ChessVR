@@ -9,7 +9,7 @@ Structured data for ChessVR that is not part of the Unity project. Each dataset 
 
 ## asset-research
 
-This folder is the **single source of truth** for the asset-pick docs in [docs/asset-picks/](../docs/asset-picks/README.md) and the asset board. After you change a file here, rebuild with the tool in [tools/asset-research](../tools/asset-research/README.md) and commit the data and the rebuilt docs together. CI fails if they disagree.
+This folder is the **single source of truth** for the asset-pick docs in [docs/asset-picks/](../docs/asset-picks/) and the asset board. After you change a file here, rebuild with the tool in [tools/asset-research](../tools/asset-research/README.md) and commit the data and the rebuilt docs together. CI fails if they disagree.
 
 There are two research passes. Each pass has its own catalogue, read on its own date:
 

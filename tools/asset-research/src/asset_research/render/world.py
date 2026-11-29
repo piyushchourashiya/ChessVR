@@ -146,7 +146,7 @@ class WorldRenderer:
         out = [
             f"# {civ['name']}: world and audio assets",
             "",
-            f"How these were picked: [game-assets/README.md](README.md) · Civ kit: [pilot/{cid}.md](../piece-clips/pilot/{cid}.md) · Piece picks: [piece-clips/assets/{cid}.md](../piece-clips/assets/{cid}.md)",
+            f"How these were picked: [world/README.md](README.md) · Civ kit: [pilot/{cid}.md](../../piece-clips/pilot/{cid}.md) · Piece picks: [pieces/{cid}.md](../pieces/{cid}.md)",
             "",
             f"Period from the civ kit: **{civ['period']}**. Prices as shown on {self.as_of}; Fab prices are in ₹ incl. 18% GST, and sales end.",
             "",
@@ -254,7 +254,7 @@ class WorldRenderer:
         dem_url = self.asset("copernicus-dem")["url"]
         return f"""# Assets beyond the pieces: world, audio, UI and store
 
-Everything else the 4 pilot civs need to become a playable, shippable Quest game, beyond the 24 pieces in [piece-clips/assets](../piece-clips/assets/README.md). Researched {self.as_of}.
+Everything else the 4 pilot civs need to become a playable, shippable Quest game, beyond the 24 pieces in [pieces/](../pieces/README.md). Researched {self.as_of}.
 
 | File | What it is |
 |---|---|
@@ -300,7 +300,7 @@ Everything else the 4 pilot civs need to become a playable, shippable Quest game
 
 ## 3. How picks were judged
 
-The same gates as the [piece pass](../piece-clips/assets/README.md#2-how-picks-were-judged). Licence is pass/fail; candidates that pass are ranked on accuracy, then quality, then Quest effort, then price.
+The same gates as the [piece pass](../pieces/README.md#2-how-picks-were-judged). Licence is pass/fail; candidates that pass are ranked on accuracy, then quality, then Quest effort, then price.
 
 1. **Accurate.** Fits the kit's period and avoids its "things to avoid" list. Nothing modern: no roads, pylons or contrails in photos and skies; no traffic, planes or out-of-period bells in recordings; no instruments from the wrong period or region in music.
 2. **Advanced.** Photoreal PBR with clean LODs. Audio at 24-bit/48 kHz or better with seamless loops; ambisonic beds are a plus. Music played on real period instruments.
@@ -309,7 +309,7 @@ The same gates as the [piece pass](../piece-clips/assets/README.md#2-how-picks-w
 
 ## 4. World budget on Quest 3
 
-The frame is about 1.5M triangles and 200 draw calls ([piece pass §3](../piece-clips/assets/README.md#3-quest-budget)); the pieces use about 450k triangles. These are targets to confirm by profiling.
+The frame is about 1.5M triangles and 200 draw calls ([piece pass §3](../pieces/README.md#3-quest-budget)); the pieces use about 450k triangles. These are targets to confirm by profiling.
 
 | Layer | Triangles | Draw calls | Notes |
 |---|---|---|---|
@@ -319,7 +319,7 @@ The frame is about 1.5M triangles and 200 draw calls ([piece pass §3](../piece-
 | Far field (> 30 m) | ~0 | 1 | Pre-rendered 360° cubemap |
 | Hands + UI | ≤ 50k | ≤ 20 | |
 
-Lighting is baked only, so the clip's one dynamic light ([VR rules](../piece-clips/README.md#6-vr-rules)) stays free.
+Lighting is baked only, so the clip's one dynamic light ([VR rules](../../piece-clips/README.md#6-vr-rules)) stays free.
 
 ## 5. How to build the surroundings
 
@@ -391,7 +391,7 @@ Flagged only; the civ kits are unchanged.
 3. Email Thomas Kole to confirm game use of the Tenochtitlan file, and add its CC BY credit.
 4. Build one civ's surroundings end to end (Aztecs or Japanese have the strongest inputs), render its cubemap, and profile on a Quest 3 against §4.
 5. Brief the music commission with the civ kits and the instrument lists in each civ file.
-6. Add a row to [Game/CREDITS.md](../../Game/CREDITS.md) for every imported asset, including the CC BY and Copernicus notices.
+6. Add a row to [Game/CREDITS.md](../../../Game/CREDITS.md) for every imported asset, including the CC BY and Copernicus notices.
 7. Design the endgame sequences (clip README §3), then source them.
 """
 

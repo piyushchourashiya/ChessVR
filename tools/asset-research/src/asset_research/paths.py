@@ -14,9 +14,10 @@ SCHEMA_DIR = Path("data/schema")
 LINKCHECK_CSV = DATA_DIR / "linkcheck.csv"
 
 # Generated outputs, relative to the repo root.
-PIECES_DOCS = Path("docs/piece-clips/assets")
-WORLD_DOCS = Path("docs/game-assets")
-BOARD_HTML = Path("tools/asset-research/board/chessvr-asset-board.html")
+ASSET_PICKS = Path("docs/asset-picks")
+PIECES_DOCS = ASSET_PICKS / "pieces"
+WORLD_DOCS = ASSET_PICKS / "world"
+BOARD_HTML = ASSET_PICKS / "board.html"
 
 
 class RepoNotFound(RuntimeError):

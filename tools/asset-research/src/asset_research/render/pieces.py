@@ -118,12 +118,12 @@ class PiecesRenderer:
             for aid, _ in pairs(p["model"]["top"]):
                 shared.setdefault(aid, set()).add(p["piece"])
         shared_rows = [(aid, sorted(v, key=self.piece_order.index)) for aid, v in shared.items() if len(v) > 1]
-        sheet = f"../pilot/{civ['id']}.md"
+        sheet = f"../../piece-clips/pilot/{civ['id']}.md"
         out = []
         out.append(f"# {civ['name']}: asset picks")
         out.append("")
         out.append(
-            f"How these were picked: [assets/README.md](README.md) · Shot sheets: [pilot/{civ['id']}.md]({sheet}) · Framework: [piece-clips/README.md](../README.md)"
+            f"How these were picked: [pieces/README.md](README.md) · Shot sheets: [pilot/{civ['id']}.md]({sheet}) · Framework: [piece-clips/README.md](../../piece-clips/README.md)"
         )
         out.append("")
         out.append(
@@ -184,7 +184,7 @@ class PiecesRenderer:
 
 The most advanced, historically accurate assets found for every piece of the 4 pilot civs (24 pieces), covering models, animations, sound effects and VFX. Researched {self.as_of}.
 
-Everything else the game needs (surroundings, board sets, ambience, music, UI, XR tech and store art) is in [docs/game-assets/](../../game-assets/README.md).
+Everything else the game needs (surroundings, board sets, ambience, music, UI, XR tech and store art) is in [world/](../world/README.md).
 
 | File | What it is |
 |---|---|
@@ -210,7 +210,7 @@ Licence is pass/fail. Candidates that passed were ranked on accuracy, then quali
 1. **Accurate.** Fits the civ kit's period and the piece's concept, and avoids everything on the kit's "things to avoid" list. ✓ means the listing was read and its preview image checked by eye. ◐ means only the listing was read. ○ means the store blocks automated reading, so the facts come from search results.
 2. **Advanced.** PBR textures, clean topology, a humanoid rig that Unity's Humanoid or Mixamo can retarget, and LODs where offered. A dense source is fine when its detail can be baked into normal maps.
 3. **Quest fit.** See §3.
-4. **Licence and IP.** The licence must allow a commercial Quest game built in Unity. Excluded: CC-BY-NC, editorial, personal-use-only and UE-Only licences, game rips, fan art of other IP, and AI-generated marketplace models (quality and provenance). The [IP rules](../README.md#7-ip-and-history-rules) also apply: no real clan *mon*, no Rising Sun flag, no Tudor roses.
+4. **Licence and IP.** The licence must allow a commercial Quest game built in Unity. Excluded: CC-BY-NC, editorial, personal-use-only and UE-Only licences, game rips, fan art of other IP, and AI-generated marketplace models (quality and provenance). The [IP rules](../../piece-clips/README.md#7-ip-and-history-rules) also apply: no real clan *mon*, no Rising Sun flag, no Tudor roses.
 
 ## 3. Quest budget
 
@@ -225,7 +225,7 @@ Meta's Quest 3 guidance is about 1.5M triangles and 200 draw calls per frame ([M
 
 - Use one 2K PBR texture set per piece type, shared by every copy, and instance the copies.
 - Most picks are denser than this. Each piece's "Before use" list says how much reduction it needs.
-- Effects follow the [VR rules](../README.md#6-vr-rules): at most 2 particle systems and 1 dynamic light per clip.
+- Effects follow the [VR rules](../../piece-clips/README.md#6-vr-rules): at most 2 particle systems and 1 dynamic light per clip.
 - Use the built-in Particle System, not VFX Graph, which has limited mobile support.
 
 ## 4. Licences and formats
@@ -289,7 +289,7 @@ Flagged only; the pilot shot sheets are unchanged.
 3. Export the Unreal-only picks to FBX, import them into Unity and retarget them to Humanoid.
 4. Reduce each piece to the §3 budget and bake normal maps.
 5. Add a row to [Game/CREDITS.md](../../../Game/CREDITS.md) for every imported asset: name, path, source URL, author, licence.
-6. Fix the wording of [README §7](../README.md#7-ip-and-history-rules). It says all models are "original"; with bought assets it should say "original or licensed".
+6. Fix the wording of [piece-clips README §7](../../piece-clips/README.md#7-ip-and-history-rules). It says all models are "original"; with bought assets it should say "original or licensed".
 7. Brief the commissions in §7 with the civ kits and these docs.
 """
 

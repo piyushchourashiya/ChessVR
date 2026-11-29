@@ -9,7 +9,7 @@ Copy this to the top of each civ's file. The kit defines everything the civ's si
 | Field | Value |
 |---|---|
 | **Period** | <one period for all six pieces, e.g. "13th–15th c."> |
-| **Civ reference** | [<Civ>](../../aoe2-de-civilisations.md#<anchor>) · region group: <one of the 8> |
+| **Civ reference** | [<Civ>](../../reference/aoe2-de-civilisations.md#<anchor>) · region group: <one of the 8> |
 | **Palette** | <2 primary and 1 accent colour, with hex values. White and black sides use the same palette and differ in materials or trim> |
 | **Materials** | <e.g. stone, iron, wool, lacquer, feathers> |
 | **Architecture motif** | <used for the rook and the board edge> |
