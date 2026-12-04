@@ -1,0 +1,699 @@
+{
+  "$schema": "../../schema/assets.schema.json",
+  "assets": {
+    "karokami-table": {
+      "kind": "furniture",
+      "name": "Medieval Table and Bench",
+      "seller": "Karokami",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/0c7ab790-48de-4799-9ebd-f0dfa61ece1d",
+      "price": {
+        "amount": 1635.26,
+        "currency": "INR",
+        "label": null
+      },
+      "licence": "Fab (check listing)",
+      "formats": "FBX, OBJ, Blender",
+      "specs": "Trestle table, bench and stool on one UV set; 2K and 4K PBR; modelled on 15th-century European carpentry",
+      "check": "listing"
+    },
+    "milanese-trestle": {
+      "kind": "furniture",
+      "name": "Trestle table",
+      "seller": "Francesco Milanese",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/96a71dfc-a032-4c8f-816f-2b4d3b15dc0b",
+      "price": {
+        "amount": 544.36,
+        "currency": "INR",
+        "label": null
+      },
+      "licence": "Fab (check listing)",
+      "formats": "FBX, OBJ, GLB, Blender",
+      "specs": "Table only; 17.7k tris; 2K PBR",
+      "check": "listing"
+    },
+    "hk-hedgerow": {
+      "kind": "foliage",
+      "name": "UK Hedgerow 3D Collection",
+      "seller": "HKhalife",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/ce117f9e-da4d-4172-ae34-750fca2f564b",
+      "price": {
+        "amount": 2180.7,
+        "currency": "INR",
+        "label": "from"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "FBX, OBJ, glTF, Unreal, Blender",
+      "specs": "Beech hedge, cotoneaster, ivy, bare branches, stone paths; 5k–130k tris per bush",
+      "check": "listing"
+    },
+    "yagiz-oak": {
+      "kind": "foliage",
+      "name": "3 English Oak",
+      "seller": "Yagiz",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/8a517c31-6e78-4a42-b84d-3dc65026660f",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "OBJ, glTF/GLB, USDZ",
+      "specs": "Three oaks, about 8–10k tris each; DDS textures",
+      "check": "listing"
+    },
+    "freshcan-medieval": {
+      "kind": "environment",
+      "name": "Modular Medieval Worlds (Town & Monastery)",
+      "seller": "FreshCan",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/497c793c-7262-4a8a-9bb5-78a423217982",
+      "price": {
+        "amount": 4363.04,
+        "currency": "INR",
+        "label": null
+      },
+      "licence": "Fab (check listing)",
+      "formats": "Unreal 5.3+ only",
+      "specs": "16 km² and 4 km² maps: rolling hills, fields, river; 23 tree types; monastery and castle kits; Central European look",
+      "check": "listing"
+    },
+    "freshcan-steppe": {
+      "kind": "environment",
+      "name": "Steppe Environment 4x4km Landscape",
+      "seller": "FreshCan",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/9cdecdcd-0304-4f49-a3f8-4039aa3b8580",
+      "price": {
+        "amount": 3817.6,
+        "currency": "INR",
+        "label": "sale −50%"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "Unreal only",
+      "specs": "Procedural 4×4 km steppe; Anatolian steppe plant atlases (photometric stereo); hills, background mountains; also a lake, reeds, poplars and willows",
+      "check": "listing"
+    },
+    "megascans-rocky-steppe": {
+      "kind": "texture",
+      "name": "Rocky Steppe (surface)",
+      "seller": "Quixel Megascans",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/8fedab16-e572-4dd7-8e54-df447a50fc1c",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "Texture set, glTF",
+      "specs": "1×1 m surface scan at 8K/m; full PBR maps",
+      "check": "listing"
+    },
+    "kole-tenochtitlan": {
+      "kind": "environment",
+      "name": "A Portrait of Tenochtitlan (Blender file)",
+      "seller": "Thomas Kole",
+      "store": "retratodetenochtitlan.mx",
+      "url": "https://retratodetenochtitlan.mx/files/tenochtitlan_blender.html",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free (CC BY 4.0)"
+      },
+      "licence": "CC BY 4.0 (models, textures, composition); no use as AI input",
+      "formats": "Blender 4.3+ (.blend), Cycles or EEVEE",
+      "specs": "The interactive viewer's city tiles, landscape and lighting; low detail, made for distance; advisers include Michael E. Smith and Barbara E. Mundy",
+      "check": "listing"
+    },
+    "oleksiy-cattails": {
+      "kind": "foliage",
+      "name": "Cattails set mid poly game ready",
+      "seller": "oleksiy_foliage",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/8d022d02-bfb1-47dd-aff1-aa85fd987338",
+      "price": {
+        "amount": 1089.8,
+        "currency": "INR",
+        "label": null
+      },
+      "licence": "Fab (check listing)",
+      "formats": "FBX + Unreal setup",
+      "specs": "8 cattails; 2K maps incl. translucency; Unreal auto-LODs only",
+      "check": "listing"
+    },
+    "oleksiy-phragmites": {
+      "kind": "foliage",
+      "name": "Common reeds (Phragmites australis) mid poly set",
+      "seller": "oleksiy_foliage",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/5bdadaa3-bd04-4fce-af2a-ee5aeb9b60bb",
+      "price": {
+        "amount": 1089.8,
+        "currency": "INR",
+        "label": null
+      },
+      "licence": "Fab (check listing)",
+      "formats": "FBX + Unreal setup",
+      "specs": "3 reed clumps; 2K maps",
+      "check": "listing"
+    },
+    "albenque-wetland": {
+      "kind": "foliage",
+      "name": "Modular Wetland Plants Set 01",
+      "seller": "Romain Albenque",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/e0ed5a33-d787-47a0-99ec-9f0462436e4b",
+      "price": {
+        "amount": 980.71,
+        "currency": "INR",
+        "label": null
+      },
+      "licence": "Fab (check listing)",
+      "formats": "FBX, Collada, OBJ",
+      "specs": "Cattail, yellow water-lily, plume grass; 3,485 polys in all; 3–4 LODs; one review, rated 1.0",
+      "check": "listing"
+    },
+    "3dtree-maize": {
+      "kind": "foliage",
+      "name": "Maize – Zea mays",
+      "seller": "3DTree",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/10bb95d6-63a7-42e7-a8ed-c40014b3bd16",
+      "price": {
+        "amount": 839.22,
+        "currency": "INR",
+        "label": "sale −30%"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "FBX, glTF/GLB, 3ds Max",
+      "specs": "Plants at every growth stage; triangle counts not stated",
+      "check": "listing"
+    },
+    "edo-war-camp": {
+      "kind": "environment",
+      "name": "Japanese War Camp",
+      "seller": "Edo Factory",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/f391463e-f569-4d09-93cc-6ee6d18d16e8",
+      "price": {
+        "amount": 654.2,
+        "currency": "INR",
+        "label": null
+      },
+      "licence": "Fab (check listing)",
+      "formats": "Unreal only",
+      "specs": "Camp curtains (jinmaku) and nobori with cloth physics, tate shields, yari, yumi, naginata, braziers, armour box, table, stool, stands; set before the Edo period",
+      "check": "seen"
+    },
+    "hk-pine": {
+      "kind": "foliage",
+      "name": "Japanese Black Pine Tree Pack",
+      "seller": "HKhalife",
+      "store": "Superhive",
+      "url": "https://superhivemarket.com/products/japanese-black-pine-tree-pack",
+      "price": {
+        "amount": 7.99,
+        "currency": "USD",
+        "label": null
+      },
+      "alt": [
+        {
+          "store": "RenderHub",
+          "url": "https://www.renderhub.com/hkhalife/japanese-black-pine-tree-pack-1",
+          "price": {
+            "amount": 9.0,
+            "currency": "USD",
+            "label": "Extended Use licence"
+          }
+        }
+      ],
+      "licence": "Royalty Free",
+      "formats": "Blender (FBX/Unity in the RenderHub copy)",
+      "specs": "Pinus thunbergii in pruned (niwaki) shapes; 82k polys; no LODs stated",
+      "check": "listing"
+    },
+    "copernicus-dem": {
+      "kind": "data",
+      "name": "Copernicus DEM GLO-30",
+      "seller": "ESA / Copernicus",
+      "store": "Copernicus Data Space",
+      "url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free (notice required)"
+      },
+      "licence": "Copernicus DEM licence: free, commercial use allowed; ship the source notice and disclaimer",
+      "formats": "GeoTIFF",
+      "specs": "30 m worldwide elevation, for real horizons rendered into the backdrops",
+      "check": "unverified"
+    },
+    "ph-sky-britons": {
+      "kind": "sky",
+      "name": "Kloofendal 48d Partly Cloudy (Pure Sky)",
+      "seller": "Poly Haven",
+      "store": "Poly Haven",
+      "url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free (CC0)"
+      },
+      "licence": "CC0",
+      "formats": "HDR/EXR up to 16K",
+      "specs": "Midday, partly cloudy; sky only, no ground",
+      "check": "listing"
+    },
+    "ph-sky-mongols": {
+      "kind": "sky",
+      "name": "Qwantani Noon (Pure Sky)",
+      "seller": "Poly Haven",
+      "store": "Poly Haven",
+      "url": "https://polyhaven.com/a/qwantani_noon_puresky",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free (CC0)"
+      },
+      "licence": "CC0",
+      "formats": "HDR/EXR up to 24K",
+      "specs": "Clear midday, high contrast; sky only",
+      "check": "listing"
+    },
+    "ph-sky-aztecs": {
+      "kind": "sky",
+      "name": "Pizzo Pernice (Pure Sky)",
+      "seller": "Poly Haven",
+      "store": "Poly Haven",
+      "url": "https://polyhaven.com/a/pizzo_pernice_puresky",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free (CC0)"
+      },
+      "licence": "CC0",
+      "formats": "HDR/EXR up to 20K",
+      "specs": "Clear midday, high contrast; sky only",
+      "check": "listing"
+    },
+    "ph-sky-japanese": {
+      "kind": "sky",
+      "name": "Kloofendal Misty Morning (Pure Sky)",
+      "seller": "Poly Haven",
+      "store": "Poly Haven",
+      "url": "https://polyhaven.com/a/kloofendal_misty_morning_puresky",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free (CC0)"
+      },
+      "licence": "CC0",
+      "formats": "HDR/EXR up to 24K",
+      "specs": "Overcast, low contrast; sky only",
+      "check": "listing"
+    },
+    "polyhaven-textures": {
+      "kind": "texture",
+      "name": "Poly Haven textures",
+      "seller": "Poly Haven",
+      "store": "Poly Haven",
+      "url": "https://polyhaven.com/textures",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free (CC0)"
+      },
+      "licence": "CC0",
+      "formats": "PBR sets up to 8K",
+      "specs": "Scanned PBR materials; ids named per use",
+      "check": "listing"
+    },
+    "ambientcg": {
+      "kind": "texture",
+      "name": "ambientCG materials",
+      "seller": "ambientCG",
+      "store": "ambientCG",
+      "url": "https://ambientcg.com",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free (CC0)"
+      },
+      "licence": "CC0",
+      "formats": "PBR sets",
+      "specs": "Birch (Wood090A), felt (Fabric034), leather (Leather037), wicker (Wicker013)",
+      "check": "listing"
+    },
+    "polyhaven-chess": {
+      "kind": "model",
+      "name": "Chess Set",
+      "seller": "Riley Queen (Poly Haven)",
+      "store": "Poly Haven",
+      "url": "https://polyhaven.com/a/chess_set",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free (CC0)"
+      },
+      "licence": "CC0",
+      "formats": "glTF, FBX, Blend",
+      "specs": "Marble pieces and glossy board; 76,920 tris; 8K textures",
+      "check": "listing"
+    },
+    "freesound-rooks": {
+      "kind": "ambience",
+      "name": "Rook-colony recordings (Seaford; Nunney Castle)",
+      "seller": "Freesound uploaders",
+      "store": "Freesound",
+      "url": "https://freesound.org/s/18795/",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free if CC0/CC-BY"
+      },
+      "alt": [
+        {
+          "store": "Freesound",
+          "url": "https://freesound.org/s/147851/",
+          "price": {
+            "amount": 0.0,
+            "currency": null,
+            "label": "Free"
+          }
+        }
+      ],
+      "licence": "Check each file: CC0 or CC-BY only",
+      "formats": "WAV",
+      "specs": "Rooks at English nest sites",
+      "check": "unverified"
+    },
+    "freesound-anatolia-wind": {
+      "kind": "ambience",
+      "name": "Wind in bush and grass on an Anatolian plain",
+      "seller": "felix.blume",
+      "store": "Freesound",
+      "url": "https://freesound.org/people/felix.blume/sounds/215414/",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free if CC0/CC-BY"
+      },
+      "licence": "Check the file's licence",
+      "formats": "WAV",
+      "specs": "Open-grassland wind recorded on the Anatolian steppe",
+      "check": "unverified"
+    },
+    "wooden-chess-sounds": {
+      "kind": "sfx",
+      "name": "Wooden Chess Sounds",
+      "seller": "no9 Game Sounds",
+      "store": "Unity Asset Store",
+      "url": "https://assetstore.unity.com/packages/audio/sound-fx/foley/wooden-chess-sounds-133432",
+      "price": {
+        "amount": 7.0,
+        "currency": "USD",
+        "label": null
+      },
+      "licence": "Unity Asset Store EULA",
+      "formats": "Unity package (12.4 MB)",
+      "specs": "Chessmen placing, sliding, scattering, rolling; box and board",
+      "check": "listing"
+    },
+    "ultimate-chess-sfx": {
+      "kind": "sfx",
+      "name": "Ultimate Chess SFX",
+      "seller": "A Sound Effect",
+      "store": "A Sound Effect",
+      "url": "https://asoundeffect.com/sound-library/Ultimate-Chess-Sfx",
+      "price": {
+        "amount": 36.0,
+        "currency": "USD",
+        "label": null
+      },
+      "licence": "A Sound Effect royalty-free (check listing)",
+      "formats": "WAV",
+      "specs": "Setup, play and board foley recorded in a treated foley suite",
+      "check": "unverified"
+    },
+    "ui-sfx-medieval": {
+      "kind": "sfx",
+      "name": "User Interface SFX Vol. 1 – Medieval RPG GUI Sounds",
+      "seller": "Cyberwave Orchestra",
+      "store": "Unity Asset Store",
+      "url": "https://assetstore.unity.com/packages/audio/sound-fx/user-interface-sfx-vol-1-medieval-rpg-gui-sounds-258163",
+      "price": {
+        "amount": 25.0,
+        "currency": "USD",
+        "label": null
+      },
+      "licence": "Unity Asset Store EULA",
+      "formats": "Unity package (23.3 MB)",
+      "specs": "Wood and stone button clicks, menu transitions",
+      "check": "listing"
+    },
+    "huehuetl-loops": {
+      "kind": "music",
+      "name": "Huehuetl – Mexican Percussion Loops",
+      "seller": "Image Sounds",
+      "store": "Loopmasters",
+      "url": "https://www.loopcloud.com/genres/146-South-American/products/20722-Huehuetl",
+      "price": {
+        "amount": 10.95,
+        "currency": "USD",
+        "label": "sale; was $22.22"
+      },
+      "licence": "Royalty-free",
+      "formats": "WAV 24-bit/44.1 kHz",
+      "specs": "744 multitrack loops, 80–140 BPM",
+      "check": "listing"
+    },
+    "unity-xri-hands": {
+      "kind": "sdk",
+      "name": "XR Interaction Toolkit 3 + XR Hands",
+      "seller": "Unity",
+      "store": "Unity packages",
+      "url": "https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.5/manual/samples-hands-interaction-demo.html",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free"
+      },
+      "licence": "Unity package licence",
+      "formats": "Unity packages",
+      "specs": "Grab interactables, hand visualiser, world-space UI input, haptic impulses; needs OpenXR 1.11+ (the project has 1.13)",
+      "check": "listing"
+    },
+    "meta-isdk": {
+      "kind": "sdk",
+      "name": "Meta XR Interaction SDK (v209)",
+      "seller": "Meta",
+      "store": "Meta developers",
+      "url": "https://developers.meta.com/horizon/documentation/unity/unity-isdk-getting-started-unityxr/",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free"
+      },
+      "licence": "Meta SDK licence",
+      "formats": "Unity packages",
+      "specs": "Hands, poke and grab, Horizon OS UI Set; needs Unity 6000.0.66f2+; reduced features on the Unity XR path",
+      "check": "listing"
+    },
+    "meta-haptics": {
+      "kind": "sdk",
+      "name": "Meta Haptics SDK + Haptics Studio",
+      "seller": "Meta",
+      "store": "Meta developers",
+      "url": "https://developers.meta.com/horizon/documentation/unity/unity-haptics-sdk-get-started/",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free"
+      },
+      "licence": "Meta SDK licence",
+      "formats": "Unity package; Studio for macOS and Windows",
+      "specs": "34 premade clips; author clips from audio; needs the Meta XR feature group on OpenXR",
+      "check": "listing"
+    },
+    "meta-audio": {
+      "kind": "sdk",
+      "name": "Meta XR Audio SDK (v85)",
+      "seller": "Meta",
+      "store": "Meta developers",
+      "url": "https://developers.meta.com/horizon/documentation/unity/meta-xr-audio-sdk-unity/",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free"
+      },
+      "licence": "Meta SDK licence",
+      "formats": "Unity plug-in",
+      "specs": "HRTF spatialiser, first-order ambisonics (AmbiX), room acoustics; final version, feature-frozen since Feb 2026",
+      "check": "listing"
+    },
+    "steam-audio": {
+      "kind": "sdk",
+      "name": "Steam Audio",
+      "seller": "Valve",
+      "store": "GitHub",
+      "url": "https://valvesoftware.github.io/steam-audio",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free (Apache-2.0)"
+      },
+      "licence": "Apache-2.0",
+      "formats": "Unity plug-in",
+      "specs": "HRTF, ambisonics, reflections; Android ARM64; open source and maintained",
+      "check": "listing"
+    },
+    "unity-meta-openxr": {
+      "kind": "sdk",
+      "name": "Unity OpenXR: Meta (AR Foundation)",
+      "seller": "Unity",
+      "store": "Unity packages",
+      "url": "https://docs.unity3d.com/Packages/com.unity.xr.meta-openxr@2.4/manual/features/planes.html",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free"
+      },
+      "licence": "Unity package licence",
+      "formats": "Unity package",
+      "specs": "Passthrough and plane detection with a Table label; the player must have run Space Setup",
+      "check": "listing"
+    },
+    "meta-uiset": {
+      "kind": "ui",
+      "name": "Meta Horizon OS UI Set (Figma)",
+      "seller": "Meta",
+      "store": "Meta developers",
+      "url": "https://developers.meta.com/horizon/documentation/unity/unity-isdk-uiset",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free download"
+      },
+      "licence": "Licence not stated on the page",
+      "formats": "Figma; Unity (inside ISDK Essentials)",
+      "specs": "VR buttons, sliders, toggles, dropdowns, dialogs and theming",
+      "check": "listing"
+    },
+    "stylized-water-3": {
+      "kind": "shader",
+      "name": "Stylized Water 3",
+      "seller": "Staggart Creations",
+      "store": "Unity Asset Store",
+      "url": "https://assetstore.unity.com/packages/vfx/shaders/stylized-water-3-287769",
+      "price": {
+        "amount": 25.0,
+        "currency": "USD",
+        "label": "sale; was $50"
+      },
+      "licence": "Unity Asset Store EULA",
+      "formats": "URP (Unity 6)",
+      "specs": "Art-directable URP water; needs Render Graph; VR/Quest support not confirmed",
+      "check": "unverified"
+    },
+    "linework": {
+      "kind": "shader",
+      "name": "Linework: Outlines and Edge Detection",
+      "seller": "Alexander Ameye",
+      "store": "Unity Asset Store",
+      "url": "https://assetstore.unity.com/packages/vfx/shaders/linework-294140",
+      "price": {
+        "amount": 22.5,
+        "currency": "USD",
+        "label": "sale −50%"
+      },
+      "licence": "Unity Asset Store EULA",
+      "formats": "URP only (Unity 6000.0.85+)",
+      "specs": "Outline and edge-detection effects; v2.0.0, Nov 2026; VR support not stated",
+      "check": "listing"
+    },
+    "font-noto-sans": {
+      "kind": "font",
+      "name": "Noto Sans",
+      "seller": "Google Fonts",
+      "store": "Google Fonts",
+      "url": "https://fonts.google.com/noto/specimen/Noto+Sans",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free (OFL)"
+      },
+      "licence": "SIL OFL 1.1",
+      "formats": "TTF/OTF",
+      "specs": "UI text; wide script coverage",
+      "check": "unverified"
+    },
+    "font-texturina": {
+      "kind": "font",
+      "name": "Texturina",
+      "seller": "Google Fonts",
+      "store": "Google Fonts",
+      "url": "https://fonts.google.com/specimen/Texturina",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free (OFL)"
+      },
+      "licence": "SIL OFL 1.1",
+      "formats": "TTF/OTF",
+      "specs": "Textura-style blackletter, many weights",
+      "check": "listing"
+    },
+    "font-noto-mongolian": {
+      "kind": "font",
+      "name": "Noto Sans Mongolian",
+      "seller": "Google Fonts",
+      "store": "Google Fonts",
+      "url": "https://fonts.google.com/noto/specimen/Noto+Sans+Mongolian",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free (OFL)"
+      },
+      "licence": "SIL OFL 1.1",
+      "formats": "TTF/OTF",
+      "specs": "Traditional Mongolian script with vertical forms (v3.001)",
+      "check": "listing"
+    },
+    "font-yuji-syuku": {
+      "kind": "font",
+      "name": "Yuji Syuku",
+      "seller": "Google Fonts (Kinuta Font Factory)",
+      "store": "Google Fonts",
+      "url": "https://fonts.google.com/specimen/Yuji+Syuku",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free (OFL)"
+      },
+      "licence": "SIL OFL 1.1",
+      "formats": "TTF/OTF",
+      "specs": "Brush-style Japanese display face",
+      "check": "listing"
+    },
+    "phosphor-icons": {
+      "kind": "icons",
+      "name": "Phosphor Icons",
+      "seller": "Phosphor",
+      "store": "phosphoricons.com",
+      "url": "https://phosphoricons.com",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free (MIT)"
+      },
+      "licence": "MIT",
+      "formats": "SVG, font",
+      "specs": "Flag, handshake, clock, gear, arrows, crown",
+      "check": "unverified"
+    }
+  }
+}

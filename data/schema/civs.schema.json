@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "civs.schema.json",
+  "title": "Pilot civs and the chess pieces each one needs",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["pieces", "civs"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "pieces": {
+      "description": "Piece types in display order.",
+      "type": "array",
+      "items": { "$ref": "defs.schema.json#/$defs/slug" },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "civs": {
+      "description": "Pilot civs in display order.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "period", "palette"],
+        "properties": {
+          "id": { "$ref": "defs.schema.json#/$defs/slug", "description": "Also the file name of the civ's docs and its pilot shot sheet." },
+          "name": { "$ref": "defs.schema.json#/$defs/text" },
+          "period": { "$ref": "defs.schema.json#/$defs/text", "description": "Period from the civ kit, as displayed." },
+          "palette": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["name", "hex"],
+              "properties": {
+                "name": { "$ref": "defs.schema.json#/$defs/text" },
+                "hex": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

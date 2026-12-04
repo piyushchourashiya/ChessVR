@@ -1,0 +1,89 @@
+{
+  "$schema": "../schema/civs.schema.json",
+  "pieces": [
+    "king",
+    "queen",
+    "rook",
+    "bishop",
+    "knight",
+    "pawn"
+  ],
+  "civs": [
+    {
+      "id": "britons",
+      "name": "Britons",
+      "period": "c. 1270–1420",
+      "palette": [
+        {
+          "name": "Heraldic red",
+          "hex": "#A3262A"
+        },
+        {
+          "name": "Gold",
+          "hex": "#C9A227"
+        },
+        {
+          "name": "Oak",
+          "hex": "#6B4A2B"
+        }
+      ]
+    },
+    {
+      "id": "mongols",
+      "name": "Mongols",
+      "period": "c. 1206–1260",
+      "palette": [
+        {
+          "name": "Sky blue",
+          "hex": "#3A7CA5"
+        },
+        {
+          "name": "Felt white",
+          "hex": "#EDE6D6"
+        },
+        {
+          "name": "Saddle red",
+          "hex": "#B23A2E"
+        }
+      ]
+    },
+    {
+      "id": "aztecs",
+      "name": "Aztecs",
+      "period": "c. 1428–1519",
+      "palette": [
+        {
+          "name": "Turquoise",
+          "hex": "#1A9E8F"
+        },
+        {
+          "name": "Quetzal green",
+          "hex": "#2E7D32"
+        },
+        {
+          "name": "Cochineal red",
+          "hex": "#B0182F"
+        }
+      ]
+    },
+    {
+      "id": "japanese",
+      "name": "Japanese",
+      "period": "Sengoku, c. 1467–1600",
+      "palette": [
+        {
+          "name": "Lacquer black",
+          "hex": "#1C1C1C"
+        },
+        {
+          "name": "Vermilion",
+          "hex": "#D23B26"
+        },
+        {
+          "name": "Gold",
+          "hex": "#C9A227"
+        }
+      ]
+    }
+  ]
+}

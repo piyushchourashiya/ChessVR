@@ -7,7 +7,7 @@ Framework: [README](../README.md) · Templates: [civ kit](../civ-kit-template.md
 | Field | Value |
 |---|---|
 | **Period** | Sengoku era, c. 1467–1600. Matchlocks are allowed from 1543 and castle keeps (*tenshu*) from the 1570s |
-| **Civ reference** | [Japanese](../../aoe2-de-civilisations.md#japanese) · region group: Central & East Asia |
+| **Civ reference** | [Japanese](../../reference/aoe2-de-civilisations.md#japanese) · region group: Central & East Asia |
 | **Palette** | Lacquer black `#1C1C1C`, vermilion `#D23B26`, accent gold `#C9A227`. White side: white-laced armour. Black side: dark-blue-laced armour |
 | **Materials** | Lacquered iron and leather plates, silk lacing, cedar, white plaster, clay roof tiles, paper |
 | **Architecture motif** | Castle keep on a sloped stone base (*ishigaki*) |
@@ -32,7 +32,7 @@ Framework: [README](../README.md) · Templates: [civ kit](../civ-kit-template.md
 
 **Concept:** A warlord in a *jinbaori* surcoat over armour, commanding with a war fan (*gunbai*).
 **Base behaviour:** `king.stride`
-**Reference:** [Japanese: Historical background](../../aoe2-de-civilisations.md#japanese)
+**Reference:** [Japanese: Historical background](../../reference/aoe2-de-civilisations.md#japanese)
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|
@@ -54,7 +54,7 @@ Framework: [README](../README.md) · Templates: [civ kit](../civ-kit-template.md
 
 **Concept:** A samurai on foot who crosses the board in one fast, low dash, then draws and resheathes.
 **Base behaviour:** `queen.surge`
-**Reference:** [Japanese: Unique unit, Focus (infantry), Bonuses (infantry attack faster)](../../aoe2-de-civilisations.md#japanese)
+**Reference:** [Japanese: Unique unit, Focus (infantry), Bonuses (infantry attack faster)](../../reference/aoe2-de-civilisations.md#japanese)
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|
@@ -76,7 +76,7 @@ Framework: [README](../README.md) · Templates: [civ kit](../civ-kit-template.md
 
 **Concept:** A multi-roofed castle keep (*tenshu*) on a sloped stone base, with gilded roof ornaments.
 **Base behaviour:** `rook.slide`
-**Reference:** [Japanese: Unique technologies (Yasama towers), Bonuses](../../aoe2-de-civilisations.md#japanese)
+**Reference:** [Japanese: Unique technologies (Yasama towers), Bonuses](../../reference/aoe2-de-civilisations.md#japanese)
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|
@@ -98,7 +98,7 @@ Framework: [README](../README.md) · Templates: [civ kit](../civ-kit-template.md
 
 **Concept:** A Buddhist warrior monk in a head cowl, carrying a *naginata* (polearm) and prayer beads.
 **Base behaviour:** `bishop.glide`
-**Reference:** [Japanese: Historical background](../../aoe2-de-civilisations.md#japanese), plus temple communities in the Sengoku
+**Reference:** [Japanese: Historical background](../../reference/aoe2-de-civilisations.md#japanese), plus temple communities in the Sengoku
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|
@@ -120,7 +120,7 @@ Framework: [README](../README.md) · Templates: [civ kit](../civ-kit-template.md
 
 **Concept:** A mounted samurai archer in the tradition of shooting at the gallop, with a *sashimono* flag on his back.
 **Base behaviour:** `knight.leap`
-**Reference:** [Japanese: Historical background (warrior clans)](../../aoe2-de-civilisations.md#japanese)
+**Reference:** [Japanese: Historical background (warrior clans)](../../reference/aoe2-de-civilisations.md#japanese)
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|
@@ -142,7 +142,7 @@ Framework: [README](../README.md) · Templates: [civ kit](../civ-kit-template.md
 
 **Concept:** A foot soldier in simple lacquered armour, carrying a long *yari* (spear) and a *sashimono* flag.
 **Base behaviour:** `pawn.step`
-**Reference:** [Japanese: Bonuses (infantry)](../../aoe2-de-civilisations.md#japanese)
+**Reference:** [Japanese: Bonuses (infantry)](../../reference/aoe2-de-civilisations.md#japanese)
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|

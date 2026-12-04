@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "defs.schema.json",
+  "title": "Shared definitions",
+  "$defs": {
+    "slug": {
+      "description": "Lower-case id: letters, digits and single hyphens.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "text": { "type": "string", "minLength": 1 },
+    "url": { "type": "string", "pattern": "^https?://\\S+$" },
+    "isoDate": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "price": {
+      "description": "A listed price. Priced: amount > 0 with currency INR (Fab, incl. 18% GST) or USD. Free: amount 0, currency null. Unknown: amount null, currency null.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["amount", "currency", "label"],
+      "properties": {
+        "amount": { "type": ["number", "null"], "minimum": 0 },
+        "currency": { "enum": ["INR", "USD", null] },
+        "label": { "type": ["string", "null"], "description": "Shown next to the price, e.g. 'sale −70%', or instead of it for free and unknown prices." }
+      },
+      "oneOf": [
+        { "properties": { "amount": { "type": "number", "exclusiveMinimum": 0 }, "currency": { "enum": ["INR", "USD"] } } },
+        { "properties": { "amount": { "const": 0 }, "currency": { "const": null }, "label": { "type": "string" } } },
+        { "properties": { "amount": { "const": null }, "currency": { "const": null }, "label": { "type": "string" } } }
+      ]
+    },
+    "ref": {
+      "description": "A pick: an asset id from pieces/assets.json or world/assets.json, and what it is used for here.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "use"],
+      "properties": {
+        "id": { "$ref": "#/$defs/slug" },
+        "use": { "$ref": "#/$defs/text" }
+      }
+    },
+    "refs": { "type": "array", "items": { "$ref": "#/$defs/ref" } },
+    "texts": { "type": "array", "items": { "$ref": "#/$defs/text" } }
+  }
+}

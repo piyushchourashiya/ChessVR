@@ -7,7 +7,7 @@ Framework: [README](../README.md) · Templates: [civ kit](../civ-kit-template.md
 | Field | Value |
 |---|---|
 | **Period** | c. 1206–1260, from Genghis Khan's proclamation to the division of the empire |
-| **Civ reference** | [Mongols](../../aoe2-de-civilisations.md#mongols) · region group: Central & East Asia |
+| **Civ reference** | [Mongols](../../reference/aoe2-de-civilisations.md#mongols) · region group: Central & East Asia |
 | **Palette** | Sky blue `#3A7CA5`, felt white `#EDE6D6`, accent saddle red `#B23A2E`. White and black sides differ in felt colour and leather tone |
 | **Materials** | Felt, lacquered leather lamellar, horsehair, birch wood, silk undershirts |
 | **Architecture motif** | Ger (felt tent) and ger cart |
@@ -30,7 +30,7 @@ Framework: [README](../README.md) · Templates: [civ kit](../civ-kit-template.md
 
 **Concept:** A khan in a fur-trimmed robe on a steppe pony, with the horsetail standard beside him.
 **Base behaviour:** `king.stride` (mounted walk)
-**Reference:** [Mongols: Historical background, Campaigns](../../aoe2-de-civilisations.md#mongols)
+**Reference:** [Mongols: Historical background, Campaigns](../../reference/aoe2-de-civilisations.md#mongols)
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|
@@ -52,7 +52,7 @@ Framework: [README](../README.md) · Templates: [civ kit](../civ-kit-template.md
 
 **Concept:** An elite horse archer who gallops any line, turning in the saddle to shoot.
 **Base behaviour:** `queen.surge`
-**Reference:** [Mongols: Focus (cavalry archers), Unique unit](../../aoe2-de-civilisations.md#mongols)
+**Reference:** [Mongols: Focus (cavalry archers), Unique unit](../../reference/aoe2-de-civilisations.md#mongols)
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|
@@ -74,7 +74,7 @@ Framework: [README](../README.md) · Templates: [civ kit](../civ-kit-template.md
 
 **Concept:** A large felt ger mounted on a wooden cart and pulled by oxen, a mobile home and fortress.
 **Base behaviour:** `rook.slide`
-**Reference:** [Mongols: Unique technologies (Nomads)](../../aoe2-de-civilisations.md#mongols), plus Rubruck's account
+**Reference:** [Mongols: Unique technologies (Nomads)](../../reference/aoe2-de-civilisations.md#mongols), plus Rubruck's account
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|
@@ -96,7 +96,7 @@ Framework: [README](../README.md) · Templates: [civ kit](../civ-kit-template.md
 
 **Concept:** A shaman (*böö*) with a frame drum who moves inside a spiral of juniper smoke. The figure is shown with dignity and isn't made exotic.
 **Base behaviour:** `bishop.glide`
-**Reference:** [Mongols: Historical background](../../aoe2-de-civilisations.md#mongols), plus Tengrism and court shamans
+**Reference:** [Mongols: Historical background](../../reference/aoe2-de-civilisations.md#mongols), plus Tengrism and court shamans
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|
@@ -118,7 +118,7 @@ Framework: [README](../README.md) · Templates: [civ kit](../civ-kit-template.md
 
 **Concept:** A light lancer on a sturdy steppe pony who clears the L in a single bound. His lance has a hook.
 **Base behaviour:** `knight.leap`
-**Reference:** [Mongols: Focus, Bonuses (Light Cavalry)](../../aoe2-de-civilisations.md#mongols)
+**Reference:** [Mongols: Focus, Bonuses (Light Cavalry)](../../reference/aoe2-de-civilisations.md#mongols)
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|
@@ -140,7 +140,7 @@ Framework: [README](../README.md) · Templates: [civ kit](../civ-kit-template.md
 
 **Concept:** A warrior on foot leading his spare pony. Mongol riders kept several remounts each.
 **Base behaviour:** `pawn.step`
-**Reference:** [Mongols: Historical background](../../aoe2-de-civilisations.md#mongols), plus decimal army organisation
+**Reference:** [Mongols: Historical background](../../reference/aoe2-de-civilisations.md#mongols), plus decimal army organisation
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|
