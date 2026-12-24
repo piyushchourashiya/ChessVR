@@ -48,3 +48,6 @@ __pycache__/
 Game/Assets/ThirdParty/*
 !Game/Assets/ThirdParty/README.md
 !Game/Assets/ThirdParty/README.md.meta
+
+# Procedural art outputs (rebuild with the scripts in tools/procedural-art)
+tools/procedural-art/out/

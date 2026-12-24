@@ -12,6 +12,7 @@ Chess in VR for Meta Quest, where each player picks a historical civilisation. E
 | [docs/](docs/) | Design docs (clip framework, pilot shot sheets, Stockfish integration), the generated asset picks, reference and research notes | [docs/README.md](docs/README.md) |
 | [data/](data/) | Structured data, validated by JSON Schema. Today: the asset research | [data/README.md](data/README.md) |
 | [tools/asset-research/](tools/asset-research/) | Python tool that validates `data/asset-research` and renders `docs/asset-picks` from it | [tools/asset-research/README.md](tools/asset-research/README.md) |
+| [tools/procedural-art/](tools/procedural-art/) | Python scripts that build in-house art (pieces and props) as GLB, with their textures | [tools/procedural-art/README.md](tools/procedural-art/README.md) |
 | [.github/](.github/) | CI: asset data checks, docs link check, Unity tests | |
 
 ## Quick start

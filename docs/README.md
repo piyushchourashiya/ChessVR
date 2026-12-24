@@ -25,5 +25,6 @@ These files are rendered from [data/asset-research/](../data/README.md) by [tool
 | [reference/aoe2-de-civilisations.md](reference/aoe2-de-civilisations.md) | The 56 civilisations players choose from: region, era, history, gameplay profile |
 | [research/pieces-research-log.md](research/pieces-research-log.md) | Raw notes and sources from the pieces pass (26 Nov 2026) |
 | [research/world-research-log.md](research/world-research-log.md) | Raw notes and sources from the world & game pass (27 Nov 2026) |
+| [research/asset-fit-review.md](research/asset-fit-review.md) | Which asset picks don't fit their description, and how to make them instead (4 Dec 2026) |
 
 The latest link-check results for every source URL are in [data/asset-research/linkcheck.csv](../data/asset-research/linkcheck.csv).
