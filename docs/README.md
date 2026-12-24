@@ -1,5 +1,11 @@
 # ChessVR docs
 
+## Planning
+
+| Doc | What it is |
+|---|---|
+| [development-plan.md](development-plan.md) | The step-by-step plan from the greybox to the store: quality bars, decisions, phases 0–8 with exit gates, budget lines, risks |
+
 ## Design (hand-written)
 
 | Doc | What it is |

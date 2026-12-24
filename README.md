@@ -2,7 +2,7 @@
 
 Chess in VR for Meta Quest, where each player picks a historical civilisation. Every move plays a short, real-time 3D clip in that civilisation's style, and Stockfish runs on the headset as the AI opponent. The pilot covers 4 civs: Britons, Mongols, Aztecs and Japanese.
 
-**Status:** design docs and asset research are done for the pilot civs, and a Unity greybox runs the Aztec King's three clips with their real timing and interrupt rules.
+**Status:** design docs and asset research are done for the pilot civs, and a Unity greybox runs the Aztec King's three clips with their real timing and interrupt rules. What comes next, phase by phase, is in the [development plan](docs/development-plan.md).
 
 ## Repo map
 
