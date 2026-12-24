@@ -51,7 +51,7 @@ As of 25 December 2026:
 | **Game** | The clip system, and a greybox of the Aztec King's 3 clips, with tests ([Game/README.md](../Game/README.md)) | Chess rules, piece grabbing, the engine build, UI, final art |
 | **Unity project** | Code, assembly definitions, package list | It is unverified: no `.meta` files or `ProjectSettings/` are committed, the Unity CI job is skipped, and the Clips/Greybox assembly split has never been compiled |
 | **Art** | Asset picks for 24 pieces and the world ([asset-picks/](asset-picks/pieces/README.md)); the [asset-fit review](research/asset-fit-review.md); one script-built sample, the Aztec war canoe ([tools/procedural-art](../tools/procedural-art/README.md)) | An art bible; any final asset |
-| **Repo** | Data with schemas, the asset tool, CI for data and docs | Nothing below is on `main` yet. The restructure, the asset-fit review, the canoe sample and this plan are in an open pull request (#2). The asset-fit review and the canoe sample still await review |
+| **Repo** | Data with schemas, the asset tool, CI for data and docs. The restructure, the asset-fit review, the canoe sample and this plan are all on `main` (pull request #2 is merged) | The asset-fit review and the canoe sample still await review (step 0.2) |
 
 ## 3. Decisions
 
@@ -118,7 +118,7 @@ Phases 1 and 2 run side by side, as do Phases 4 and 5. A phase ends only when ev
 
 | Step | What | Owner |
 |---|---|---|
-| 0.1 | Merge pull request #2 into `main`. It holds the restructure, the asset-fit review, the canoe sample and this plan | Owner |
+| 0.1 | Merge pull request #2 into `main`. It holds the restructure, the asset-fit review, the canoe sample and this plan. **Done on 25 December 2026** | Owner |
 | 0.2 | Review the asset-fit review and the canoe sample, and record the outcome in each. The canoe is in the repo as a sample only. Whether script-built art meets the art bar is decided in step 2.4 | Owner, Dev |
 | 0.3 | Choose the Unity 6 LTS patch version first. The project is pinned to 6000.0.23f1, and the [world research log](research/world-research-log.md) notes that Meta's Interaction SDK needs 6000.0.66f2 or later. Install that version with Android Build Support, open `Game/` and follow the [first-time setup](../Game/README.md#first-time-setup). Commit the `.meta` files and `ProjectSettings/` | Owner |
 | 0.4 | Run the EditMode and PlayMode tests in the editor. This is the first compile of the Clips/Greybox split. Fix what fails | Owner, Dev |
@@ -132,7 +132,7 @@ Phases 1 and 2 run side by side, as do Phases 4 and 5. A phase ends only when ev
 
 **Exit gate**
 
-- [ ] Pull request #2 is merged, and nothing is left uncommitted
+- [x] Pull request #2 is merged, and nothing is left uncommitted (25 December 2026)
 - [ ] The Unity tests (EditMode and PlayMode) pass in CI
 - [ ] The greybox runs on a Quest 3 under URP at 72 Hz or better and looks as it did before the switch, with the numbers recorded
 - [ ] The art storage decision is made
