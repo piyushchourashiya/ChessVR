@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "review.schema.json",
+  "title": "Review notes for a research pass: accuracy flags, gaps, rejected candidates",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["flags", "gaps", "rejected"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "flags": {
+      "description": "Accuracy flags for the shot sheets or civ kits. Flagged only; the sheets are unchanged.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["scope", "text"],
+        "properties": {
+          "scope": { "$ref": "defs.schema.json#/$defs/text", "description": "What the flag is about, e.g. 'britons.king' or 'Seat heights'." },
+          "text": { "$ref": "defs.schema.json#/$defs/text" }
+        }
+      }
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["gap", "route"],
+        "properties": { "gap": { "$ref": "defs.schema.json#/$defs/text" }, "route": { "$ref": "defs.schema.json#/$defs/text" } }
+      }
+    },
+    "rejected": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "url", "why"],
+        "properties": {
+          "name": { "$ref": "defs.schema.json#/$defs/text" },
+          "url": { "$ref": "defs.schema.json#/$defs/url" },
+          "why": { "$ref": "defs.schema.json#/$defs/text" }
+        }
+      }
+    }
+  }
+}

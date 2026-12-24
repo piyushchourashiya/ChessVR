@@ -1,6 +1,6 @@
 # Civilisation piece clips
 
-In ChessVR, each player picks a civilisation from the [civilisations reference](../aoe2-de-civilisations.md). Each time one of that player's pieces moves, it plays a **5-second, real-time 3D clip** in the style of that civilisation.
+In ChessVR, each player picks a civilisation from the [civilisations reference](../reference/aoe2-de-civilisations.md). Each time one of that player's pieces moves, it plays a **5-second, real-time 3D clip** in the style of that civilisation.
 
 This folder holds the plan for those clips:
 
@@ -10,9 +10,9 @@ This folder holds the plan for those clips:
 | [clip-template.md](clip-template.md) | The shot-sheet template for one civ × piece |
 | [civ-kit-template.md](civ-kit-template.md) | The visual and audio kit template for one civ |
 | [pilot/](pilot/) | Full plans for the 4 pilot civs: Britons, Mongols, Aztecs, Japanese |
-| [assets/](assets/README.md) | Asset picks for every pilot piece: models, animations, SFX and VFX, with licences, prices, gaps and accuracy flags |
+| [asset-picks/pieces/](../asset-picks/pieces/README.md) | Asset picks for every pilot piece: models, animations, SFX and VFX, with licences, prices, gaps and accuracy flags |
 
-Once the pilot has been playtested, a `all-civs-matrix.csv` with a one-line concept for every civ and piece (56 × 6) will be added here.
+Once the pilot has been playtested, an `all-civs-matrix.csv` with a one-line concept for every civ and piece (56 × 6) will be added to [data/](../../data/README.md), with a schema.
 
 ---
 

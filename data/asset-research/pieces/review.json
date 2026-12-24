@@ -1,0 +1,159 @@
+{
+  "$schema": "../../schema/review.schema.json",
+  "flags": [
+    {
+      "scope": "japanese.knight",
+      "text": "Sengoku mounted samurai mostly switched from the bow to the yari from about the 1530s (Takeda). Keep the archer as 'the older tradition', or change the concept to a mounted spearman."
+    },
+    {
+      "scope": "japanese.king",
+      "text": "The best daimyo model's crescent maedate is closely tied to Date Masamune. Replace it with an original crest, as the kit avoids real clan identifiers."
+    },
+    {
+      "scope": "britons (all)",
+      "text": "1270–1420 spans the great helm (Edward I) and the bascinet (Agincourt). Pick one look for the whole set. 1340–1415 suits the longbow and the Tales Factory pack."
+    },
+    {
+      "scope": "britons.knight",
+      "text": "Full plate barding (as in the Knight Horse pack) is 15th-century. Use the cloth caparison only."
+    },
+    {
+      "scope": "mongols.bishop",
+      "text": "Most surviving shaman costumes are 19th–20th-century Buryat/Darkhad. Keep the 13th-century piece simple and dignified."
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "Aztec jaguar warrior, eagle warrior and commoner in *ichcahuipilli*",
+      "route": "One commission: a single Mexica body and rig with three costumes (jaguar suit, eagle suit with *cuauhtli* helmet, quilted cotton armour). References: Codex Mendoza, Florentine Codex. Props from the Aztec Weapon Pack."
+    },
+    {
+      "gap": "Aztec *acalli* war canoe",
+      "route": "Model a flat-bottomed dugout in-house (~2k tris). Shields from the Weapon Pack; reuse the Pawn as paddlers."
+    },
+    {
+      "gap": "Aztec tlatoani regalia",
+      "route": "Custom pointed turquoise diadem, feathered cloak and staff on the Aztec Priest base."
+    },
+    {
+      "gap": "Mongol shaman",
+      "route": "Commission a plain, dignified costume (deel, felt cap, frame drum) on the Mongol base."
+    },
+    {
+      "gap": "Japanese *sōhei*",
+      "route": "Commission robes and the *kesa-zukin* cowl on the samurai base; add *naginata* and *geta*."
+    },
+    {
+      "gap": "Small custom props",
+      "route": "Crown, banner staff, illuminated book, bill, lance, *tug* finial, hooked lance, *urga*, *tlemaitl* censer, *gunbai*, *yumi*, *kura* saddle and *abumi* stirrups, Mongol saddle, frame drum. Each is a quick model."
+    },
+    {
+      "gap": "Original art",
+      "route": "Three-lions heraldry, invented *mon*, codex-style glyphs, Lombardic letters. Original designs per the IP rules."
+    },
+    {
+      "gap": "Custom moves",
+      "route": "Banner plant, sword dub, fan snap, censer swing, frame drum, *urga* lasso, *tug* raise, *iai* draw-cut, wing sweep. Capture with Move One, or a mocap session."
+    },
+    {
+      "gap": "Recordings",
+      "route": "*Horagai* conch (no library found), frame drum, war cries. Record or license with performer credit."
+    },
+    {
+      "gap": "AI image-to-3D (optional)",
+      "route": "Rodin, Tripo and Meshy lead the 2026 comparisons for blocking out gap pieces from period references. Treat output as a draft: retopologise, rig and check accuracy. Confirm each tool's commercial terms."
+    }
+  ],
+  "rejected": [
+    {
+      "name": "Medieval King – Game Ready (Adam Richard, Fab)",
+      "url": "https://www.fab.com/listings/06289579-2b61-420f-adfd-0de865649a96",
+      "why": "Etched 16th-century full plate; off-period"
+    },
+    {
+      "name": "Knight Errant (Shao-Khan, Fab)",
+      "url": "https://www.fab.com/listings/bc58dd1a-5635-4a83-9a6e-04c3e956c1f0",
+      "why": "Close helmet and etched plate; 16th-century"
+    },
+    {
+      "name": "Medieval Crusader Knight (Extract, Fab)",
+      "url": "https://www.fab.com/listings/57b66a13-3465-457b-b258-20ff8c49e971",
+      "why": "Great helm is right but etched pauldrons are 16th-century; 124k tris"
+    },
+    {
+      "name": "Castle Forge (Hivemind, Fab)",
+      "url": "https://www.fab.com/listings/8b55ff8e-9d1c-43d8-9078-6aa03a4ffcd7",
+      "why": "Conical-roofed château towers; Nanite meshes, too heavy for Quest"
+    },
+    {
+      "name": "dForce Aztec Eagle Warrior Outfit (Daz)",
+      "url": "https://www.daz3d.com/dforce-aztec-eagle-warrior-outfit-for-genesis-8-males",
+      "why": "Plains-style feather bonnet and modern tunic; the stereotype the kit forbids"
+    },
+    {
+      "name": "Aztec warrior (Dero3D, Fab)",
+      "url": "https://www.fab.com/listings/6838cb6b-97ed-4017-ab31-1397ad13feec",
+      "why": "Fantasy styling; Inca/Maya tags"
+    },
+    {
+      "name": "Aztec Eagle Knight (Pigcraft, Sketchfab)",
+      "url": "https://sketchfab.com/3d-models/7c09cd90834d4f7c95568a18d76c05a9",
+      "why": "Unrigged ~1M-face fantasy sculpt with a spiked club; likely AI-made"
+    },
+    {
+      "name": "Aztec Warrior (WOLF, Sketchfab)",
+      "url": "https://sketchfab.com/3d-models/eab12d85a1824ae6acd8f5dfa647b063",
+      "why": "Generated with Meshy AI"
+    },
+    {
+      "name": "Aztec Warrior (metingulgez, Sketchfab)",
+      "url": "https://sketchfab.com/3d-models/9604642924664d57a97cefa68e54c2f2",
+      "why": "Fan art of a comic character (IP)"
+    },
+    {
+      "name": "Mongol Warrior (RenderHub)",
+      "url": "https://www.renderhub.com/7718726/mongol-warrior",
+      "why": "Personal-use-only licence; the same model is $9.99 on Unity with a commercial licence"
+    },
+    {
+      "name": "Mongol parametric Warrior (Polyphoria) and MONGOL NOMAD A–E (DarkMattersForge)",
+      "url": "https://www.fab.com/listings/ab2dcff0-6c0b-4b95-b6ad-326a596835fa",
+      "why": "MetaHuman clothing only; not practical in Unity on Quest"
+    },
+    {
+      "name": "Warrior Monk (Valeria Miller, Fab)",
+      "url": "https://www.fab.com/listings/b8b1b0b0-2145-4d14-834e-770d1eeb0d27",
+      "why": "Fantasy Shaolin styling (glowing eyes, tattoos); not a sōhei"
+    },
+    {
+      "name": "Samurai War Fan (YVOVY, Fab)",
+      "url": "https://www.fab.com/listings/0db6926d-9993-4724-9047-98bced983dd5",
+      "why": "AI-generated European folding fan, not a gunbai"
+    },
+    {
+      "name": "Ancient Canoes Pack (ChuckCG, Fab)",
+      "url": "https://www.fab.com/listings/118b127d-4e60-4309-9660-8227e15a8659",
+      "why": "Polynesian outrigger canoes; wrong culture"
+    },
+    {
+      "name": "Japanese Warrior Man (IdaFaber, Fab)",
+      "url": "https://www.fab.com/listings/b114f0de-4dbd-4367-83a4-01035ec84f47",
+      "why": "Good quality, but an Edo ronin look (kasa, scarf)"
+    },
+    {
+      "name": "Stylized Warriors (Selkie, Fab)",
+      "url": "https://www.fab.com/listings/dcaaeae7-639a-4b94-bf75-17bac9ae2acf",
+      "why": "Chibi/stylized look"
+    },
+    {
+      "name": "Low Poly Samurai Complete Pack (tt-3D, Fab)",
+      "url": "https://www.fab.com/listings/3bb4ea45-8719-48c2-bbd3-42c543b04cf4",
+      "why": "~600 tris per character; listing flags AI generation"
+    },
+    {
+      "name": "Samurai Light Ashigaru Cavalry Women Package (Gllow3D, Fab)",
+      "url": "https://www.fab.com/listings/8afb7db2-1c44-42b4-804a-1e84fddf2b39",
+      "why": "Hero image is a marketing poster that doesn't show the shipped models, so accuracy can't be checked"
+    }
+  ]
+}

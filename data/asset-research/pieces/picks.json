@@ -1,0 +1,1496 @@
+{
+  "$schema": "../../schema/piece-picks.schema.json",
+  "pieces": [
+    {
+      "civ": "britons",
+      "piece": "king",
+      "role": "Plantagenet king",
+      "model": {
+        "status": "pick",
+        "top": [
+          {
+            "id": "tales-medieval",
+            "use": "Noble build: heraldic surcoat over mail, plate limbs, cloak"
+          }
+        ],
+        "runner": [
+          {
+            "id": "bms-medieval",
+            "use": "Great-helm knights in surcoats, the Edward I look (heavier, not game-optimised)"
+          }
+        ],
+        "accuracy": "Surcoat over mail with plate limbs matches 1340–1415. The pack also has a great-helm knight for an earlier Edwardian look.",
+        "fixes": [
+          "Replace the fleur-de-lis with original three gold lions on red (#A3262A, #C9A227)",
+          "Add a crown and a royal banner staff (custom props)",
+          "Use the pack's LOD1–2 (about 4–15k polys) for Quest"
+        ]
+      },
+      "animation": {
+        "items": [
+          {
+            "id": "kev-basic",
+            "use": "stately stride"
+          },
+          {
+            "id": "mixamo",
+            "use": "kneel for the defeat beat"
+          }
+        ],
+        "custom": [
+          "Banner plant and sword dub (capture with Move One)",
+          "Castling walk with the rook"
+        ]
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "era-medieval",
+            "use": "rising 3-note herald trumpet over tabor"
+          },
+          {
+            "id": "boom-medieval",
+            "use": "mail jingle, sword ring"
+          },
+          {
+            "id": "sonniss-2026",
+            "use": "boots on turf, cloth snap"
+          }
+        ],
+        "custom": []
+      },
+      "vfx": {
+        "items": [
+          {
+            "id": "unity-particle-pack",
+            "use": "turf dust"
+          }
+        ],
+        "custom": [
+          "Banner flutter (vertex-shader cloth)",
+          "Gold heraldic glint (sprite)"
+        ]
+      }
+    },
+    {
+      "civ": "britons",
+      "piece": "queen",
+      "role": "Longbow company",
+      "model": {
+        "status": "pick",
+        "top": [
+          {
+            "id": "tales-medieval",
+            "use": "Archer in a dagged hood with a longbow"
+          }
+        ],
+        "runner": [
+          {
+            "id": "aed-archer",
+            "use": "Kettle-hat archers in livery jupons (Unreal only)"
+          }
+        ],
+        "accuracy": "A dagged hood, padded tunic and a self longbow fit the 14th-century English archer.",
+        "fixes": [
+          "Recolour to the Britons palette",
+          "Check the bow reads about 6 ft (yew); add an arrow bag"
+        ]
+      },
+      "animation": {
+        "items": [
+          {
+            "id": "kev-archer",
+            "use": "draw to the ear, loose, run"
+          }
+        ],
+        "custom": [
+          "Run beneath its own arrow arc (blend in code)"
+        ]
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "boom-medieval",
+            "use": "bow creak, arrow whoosh, shield thuds"
+          }
+        ],
+        "custom": []
+      },
+      "vfx": {
+        "items": [],
+        "custom": [
+          "Arrow arc with a trail renderer",
+          "Fletching motes (particles)",
+          "Arrow-ring decal"
+        ]
+      }
+    },
+    {
+      "civ": "britons",
+      "piece": "rook",
+      "role": "Edwardian castle tower",
+      "model": {
+        "status": "kitbash",
+        "top": [
+          {
+            "id": "equilibrium-castle",
+            "use": "Round crenellated drum tower + gate section"
+          }
+        ],
+        "runner": [
+          {
+            "id": "ts-towers",
+            "use": "Low-poly round tower and portcullis gate tower with LODs (not seen)"
+          }
+        ],
+        "accuracy": "Round drum towers with battlements match Caernarfon/Harlech-era work. Drop the hoarding and desert props.",
+        "fixes": [
+          "Assemble one tower with arrow slits",
+          "Add portcullis, drawbridge and beacon brazier (simple custom parts)",
+          "Limestone tint; reduce to ≤25k tris"
+        ]
+      },
+      "animation": {
+        "items": [],
+        "custom": [
+          "Portcullis, drawbridge and pennant moves as PoseSteps (no clips needed)",
+          "Archers at the slits reuse the Queen model"
+        ]
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "sonniss-2026",
+            "use": "grinding stone, chain rattle, thud, fire crackle"
+          },
+          {
+            "id": "boom-medieval",
+            "use": "iron clank"
+          }
+        ],
+        "custom": [
+          "Horn call"
+        ]
+      },
+      "vfx": {
+        "items": [
+          {
+            "id": "unity-particle-pack",
+            "use": "stone dust"
+          },
+          {
+            "id": "vefects-fire",
+            "use": "beacon fire, scaled down"
+          },
+          {
+            "id": "stylized-smoke",
+            "use": "smoke leaning to the king"
+          }
+        ],
+        "custom": []
+      }
+    },
+    {
+      "civ": "britons",
+      "piece": "bishop",
+      "role": "Benedictine monk",
+      "model": {
+        "status": "pick",
+        "top": [
+          {
+            "id": "palasky-monk",
+            "use": "Black-habit variant (Benedictine 'black monks')"
+          }
+        ],
+        "runner": [
+          {
+            "id": "aspect-monks",
+            "use": "Includes a tonsured head; FBX/GLB ready"
+          }
+        ],
+        "accuracy": "A black habit and hood fit a Benedictine. Check for a tonsured head among the skins.",
+        "fixes": [
+          "Add an illuminated manuscript prop (custom, original lettering)",
+          "Reduce to ~15k tris and bake"
+        ]
+      },
+      "animation": {
+        "items": [
+          {
+            "id": "mixamo",
+            "use": "bow, kneel in prayer"
+          }
+        ],
+        "custom": [
+          "Open and close the book"
+        ]
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "sonniss-2026",
+            "use": "page rustle, single bell tone, book thump"
+          }
+        ],
+        "custom": [
+          "Soft plainchant hum (licensed or recorded, kept subtle)"
+        ]
+      },
+      "vfx": {
+        "items": [],
+        "custom": [
+          "Gold glyph trail (particles with original Lombardic letter sprites)",
+          "Low gold beam no brighter than the scene"
+        ]
+      }
+    },
+    {
+      "civ": "britons",
+      "piece": "knight",
+      "role": "Mounted knight",
+      "model": {
+        "status": "pick",
+        "top": [
+          {
+            "id": "tales-medieval",
+            "use": "Rider: great-helm knight with surcoat and heater shield"
+          },
+          {
+            "id": "bear-knight-horse",
+            "use": "Horse: use the cloth caparison only"
+          }
+        ],
+        "runner": [
+          {
+            "id": "necturus-knight-horseman",
+            "use": "Complete Unity horse + rider with horseman clips"
+          }
+        ],
+        "accuracy": "Caparison over the horse fits 1270–1420. The plate barding in the same pack is 15th-century, so leave it off.",
+        "fixes": [
+          "Replace the crusader cross with original heraldry",
+          "Add a lance (custom)",
+          "Bake the caparison cloth for Quest",
+          "Rider + horse ≤25k tris"
+        ]
+      },
+      "animation": {
+        "items": [
+          {
+            "id": "bear-knight-horse",
+            "use": "rear, gallop, jump, land, idle and 44 rider clips"
+          }
+        ],
+        "custom": [
+          "Couched-lance strike"
+        ]
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "boom-horses",
+            "use": "hoofbeats, whinny, snort"
+          },
+          {
+            "id": "boom-medieval",
+            "use": "lance impact"
+          }
+        ],
+        "custom": [
+          "Horn blast"
+        ]
+      },
+      "vfx": {
+        "items": [
+          {
+            "id": "unity-particle-pack",
+            "use": "dust ring"
+          }
+        ],
+        "custom": [
+          "Pennant trail",
+          "Banner flash"
+        ]
+      }
+    },
+    {
+      "civ": "britons",
+      "piece": "pawn",
+      "role": "Levy billman",
+      "model": {
+        "status": "pick",
+        "top": [
+          {
+            "id": "tales-medieval",
+            "use": "Padded-jack and kettle-hat builds"
+          }
+        ],
+        "runner": [
+          {
+            "id": "vrimen-soldier",
+            "use": "Kettle hat + quilted gambeson (113k tris; drop the kite shield)"
+          }
+        ],
+        "accuracy": "Padded jack and kettle hat fit a shire levy. Add the bill, the defining weapon.",
+        "fixes": [
+          "Add a bill polearm (custom, or a polearm kit)",
+          "Target ≤8k tris (16 pawns on the board)"
+        ]
+      },
+      "animation": {
+        "items": [
+          {
+            "id": "kev-basic",
+            "use": "march"
+          },
+          {
+            "id": "mocap-spear",
+            "use": "polearm lunge and hook"
+          },
+          {
+            "id": "mixamo",
+            "use": "sit down heavily"
+          }
+        ],
+        "custom": []
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "sonniss-2026",
+            "use": "footsteps on turf, cloth"
+          },
+          {
+            "id": "boom-medieval",
+            "use": "shaft clack"
+          }
+        ],
+        "custom": []
+      },
+      "vfx": {
+        "items": [
+          {
+            "id": "unity-particle-pack",
+            "use": "dust puff"
+          }
+        ],
+        "custom": [
+          "Shared gold promotion burst"
+        ]
+      }
+    },
+    {
+      "civ": "mongols",
+      "piece": "king",
+      "role": "The Khan on a steppe pony",
+      "model": {
+        "status": "kitbash",
+        "top": [
+          {
+            "id": "as-mongol",
+            "use": "Rider: robe/deel build with fur collar"
+          },
+          {
+            "id": "bear-viking-horse",
+            "use": "Pony: Icelandic build matches the stocky Mongol horse"
+          },
+          {
+            "id": "octagon-yurt",
+            "use": "Trident-topped standards → tug"
+          }
+        ],
+        "runner": [
+          {
+            "id": "isler-mongol",
+            "use": "Alternative rider with gold-trimmed lamellar"
+          }
+        ],
+        "accuracy": "A deel with fur trim, a steppe pony and a horsetail tug on a trident finial fit 1206–1260.",
+        "fixes": [
+          "Swap the Celtic bridle and saddle for Mongol tack (high wooden saddle arches)",
+          "Dun or bay coat",
+          "Rider + pony ≤25k tris"
+        ]
+      },
+      "animation": {
+        "items": [
+          {
+            "id": "bear-viking-horse",
+            "use": "walk, mount, dismount"
+          }
+        ],
+        "custom": [
+          "Raise and plant the tug"
+        ]
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "sonuscore-mongol",
+            "use": "throat-sung drone"
+          },
+          {
+            "id": "boom-horses",
+            "use": "slow hoofbeats"
+          }
+        ],
+        "custom": [
+          "Frame-drum strikes",
+          "Wind gusts"
+        ]
+      },
+      "vfx": {
+        "items": [],
+        "custom": [
+          "Horsehair streamers (cloth cards)",
+          "Grass-ripple ring (board shader)"
+        ]
+      }
+    },
+    {
+      "civ": "mongols",
+      "piece": "queen",
+      "role": "Guard horse archer",
+      "model": {
+        "status": "pick",
+        "top": [
+          {
+            "id": "isler-mongol",
+            "use": "Rider: animated bow, bowcase, quiver, gold-trimmed lamellar"
+          },
+          {
+            "id": "bear-viking-horse",
+            "use": "Pony"
+          }
+        ],
+        "runner": [
+          {
+            "id": "necturus-horse-archer",
+            "use": "Complete rider + horse with mounted-archery clips (European look, retexture)"
+          }
+        ],
+        "accuracy": "Lamellar, bowcase and quiver on a pony fit the keshig guard.",
+        "fixes": [
+          "Retarget the mounted-archery clips to this rider",
+          "Rider + pony ≤25k tris"
+        ]
+      },
+      "animation": {
+        "items": [
+          {
+            "id": "necturus-horse-archer",
+            "use": "aim back = feigned-retreat shot, fire loops"
+          },
+          {
+            "id": "bear-viking-horse",
+            "use": "gallop, spin, rein in"
+          }
+        ],
+        "custom": []
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "boom-horses",
+            "use": "hoofbeats, whinny"
+          },
+          {
+            "id": "boom-medieval",
+            "use": "bow snap"
+          }
+        ],
+        "custom": [
+          "Whistling signal arrow"
+        ]
+      },
+      "vfx": {
+        "items": [
+          {
+            "id": "unity-particle-pack",
+            "use": "dust trail"
+          }
+        ],
+        "custom": [
+          "Arrow streak (trail)",
+          "Whistle trail"
+        ]
+      }
+    },
+    {
+      "civ": "mongols",
+      "piece": "rook",
+      "role": "Ger cart",
+      "model": {
+        "status": "kitbash",
+        "top": [
+          {
+            "id": "octagon-yurt",
+            "use": "Felt ger + wheeled cart"
+          },
+          {
+            "id": "nyi-ox",
+            "use": "Two oxen (rigged, walk cycle)"
+          }
+        ],
+        "runner": [
+          {
+            "id": "mmprops-yurt",
+            "use": "Seven ger types for the felt tent"
+          }
+        ],
+        "accuracy": "Rubruck saw gers carried whole on wide ox carts. Two oxen are a stylisation of his long teams.",
+        "fixes": [
+          "Mount a ger on a widened cart deck",
+          "Recolour the oxen brown/black",
+          "Drop the coffee set and Balbal statues",
+          "Whole piece ≤25k tris"
+        ]
+      },
+      "animation": {
+        "items": [
+          {
+            "id": "nyi-ox",
+            "use": "walk cycle, time-warped to the slide"
+          }
+        ],
+        "custom": [
+          "Door-flap swing",
+          "Wheel spin in code"
+        ]
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "sonniss-2026",
+            "use": "wheel creak, plodding, felt flap"
+          }
+        ],
+        "custom": [
+          "Ox lowing",
+          "Roof signal drum"
+        ]
+      },
+      "vfx": {
+        "items": [
+          {
+            "id": "stylized-smoke",
+            "use": "roof-crown smoke wisp"
+          },
+          {
+            "id": "unity-particle-pack",
+            "use": "dust trail"
+          }
+        ],
+        "custom": []
+      }
+    },
+    {
+      "civ": "mongols",
+      "piece": "bishop",
+      "role": "Shaman (böö)",
+      "model": {
+        "status": "gap",
+        "top": [
+          {
+            "id": "as-mongol",
+            "use": "Base body in deel"
+          }
+        ],
+        "runner": [
+          {
+            "id": "unity-mongol",
+            "use": "Cheaper base"
+          }
+        ],
+        "accuracy": "No respectful, accurate Mongol shaman asset exists; the market's shamans are fantasy. Evidence for 13th-century costume is thin, so keep it plain: deel, felt cap, frame drum.",
+        "fixes": [
+          "Commission the shaman costume and a frame drum on the shared base",
+          "Show with dignity, nothing exotic"
+        ]
+      },
+      "animation": {
+        "items": [
+          {
+            "id": "mixamo",
+            "use": "bow"
+          }
+        ],
+        "custom": [
+          "Frame-drum beats"
+        ]
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "sonuscore-mongol",
+            "use": "soft drone"
+          }
+        ],
+        "custom": [
+          "Frame drum (record or license)"
+        ]
+      },
+      "vfx": {
+        "items": [
+          {
+            "id": "stylized-smoke",
+            "use": "juniper smoke"
+          }
+        ],
+        "custom": [
+          "Slow spiral emitter"
+        ]
+      }
+    },
+    {
+      "civ": "mongols",
+      "piece": "knight",
+      "role": "Steppe lancer",
+      "model": {
+        "status": "pick",
+        "top": [
+          {
+            "id": "as-mongol",
+            "use": "Rider: heavy lamellar with aventail helmet"
+          },
+          {
+            "id": "bear-viking-horse",
+            "use": "Pony"
+          }
+        ],
+        "runner": [
+          {
+            "id": "unity-mongol",
+            "use": "Unity-ready rider, cheaper"
+          }
+        ],
+        "accuracy": "Lamellar and an aventail fit Mongol heavy cavalry, who used hooked lances to unseat riders.",
+        "fixes": [
+          "Add a hooked lance (custom)",
+          "Rider + pony ≤25k tris"
+        ]
+      },
+      "animation": {
+        "items": [
+          {
+            "id": "bear-viking-horse",
+            "use": "paw ground, one bound, landing"
+          }
+        ],
+        "custom": [
+          "Lance hook",
+          "Stand in the stirrups and blow the horn"
+        ]
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "boom-horses",
+            "use": "hoofbeats, whinny"
+          }
+        ],
+        "custom": [
+          "Horn",
+          "Clatter"
+        ]
+      },
+      "vfx": {
+        "items": [
+          {
+            "id": "unity-particle-pack",
+            "use": "dust ring"
+          }
+        ],
+        "custom": [
+          "Horsehair streamers"
+        ]
+      }
+    },
+    {
+      "civ": "mongols",
+      "piece": "pawn",
+      "role": "Arban warrior with spare pony",
+      "model": {
+        "status": "pick",
+        "top": [
+          {
+            "id": "unity-mongol",
+            "use": "Warrior: Mongol hairstyle, lamellar, wicker shield"
+          },
+          {
+            "id": "bear-viking-horse",
+            "use": "Spare pony on the reins"
+          }
+        ],
+        "runner": [
+          {
+            "id": "as-mongol",
+            "use": "Light build"
+          }
+        ],
+        "accuracy": "Hairstyle, lamellar and a wicker shield read as Mongol. The wavy sabre and lion-face discs are Yuan/fantasy touches.",
+        "fixes": [
+          "Replace the wavy sabre with a period sabre",
+          "Repaint the lion-face discs as plain mirror plates",
+          "Add an urga lasso pole (custom)",
+          "Warrior ≤8k tris"
+        ]
+      },
+      "animation": {
+        "items": [
+          {
+            "id": "kev-basic",
+            "use": "walk leading the pony"
+          },
+          {
+            "id": "bear-viking-horse",
+            "use": "mount for promotion"
+          }
+        ],
+        "custom": [
+          "Pat the pony",
+          "Urga lasso throw"
+        ]
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "boom-horses",
+            "use": "snort, hooves"
+          },
+          {
+            "id": "sonniss-2026",
+            "use": "footsteps, rope snap, whoosh"
+          }
+        ],
+        "custom": []
+      },
+      "vfx": {
+        "items": [
+          {
+            "id": "unity-particle-pack",
+            "use": "dust puff"
+          }
+        ],
+        "custom": [
+          "Grass ring for promotion"
+        ]
+      }
+    },
+    {
+      "civ": "aztecs",
+      "piece": "king",
+      "role": "Huey tlatoani",
+      "model": {
+        "status": "kitbash",
+        "top": [
+          {
+            "id": "carl-priest",
+            "use": "Base: turquoise-mosaic regalia, ear spools, nose ornament"
+          }
+        ],
+        "runner": [],
+        "accuracy": "Turquoise mosaic and ear spools are right for high Mexica rank, but the xiuhhuitzolli is a pointed turquoise diadem.",
+        "fixes": [
+          "Swap the headdress for a pointed turquoise diadem (custom)",
+          "Add a feathered cloak (tilmatli) and a feathered staff (custom)",
+          "No large penacho (kit rule)",
+          "Buy the CGTrader FBX copy or export from Unreal"
+        ]
+      },
+      "animation": {
+        "items": [
+          {
+            "id": "kev-basic",
+            "use": "stately walk"
+          },
+          {
+            "id": "mixamo",
+            "use": "sit for the defeat beat"
+          }
+        ],
+        "custom": [
+          "Raise the staff"
+        ]
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "nagual",
+            "use": "conch trumpet"
+          },
+          {
+            "id": "loop-teponaztli",
+            "use": "slit drum ×3"
+          }
+        ],
+        "custom": [
+          "Shell rattles (ayoyotl)"
+        ]
+      },
+      "vfx": {
+        "items": [],
+        "custom": [
+          "Feather drift (feather sprites)",
+          "Turquoise mosaic ring (tile decal)"
+        ]
+      }
+    },
+    {
+      "civ": "aztecs",
+      "piece": "queen",
+      "role": "Jaguar warrior",
+      "model": {
+        "status": "gap",
+        "top": [
+          {
+            "id": "rowan-weapons",
+            "use": "Macuahuitl and chimalli props"
+          }
+        ],
+        "runner": [],
+        "accuracy": "No accurate rigged jaguar-warrior asset exists. Candidates are 3D-print sculpts, NC-licensed, AI-made or fantasy.",
+        "fixes": [
+          "Commission one Mexica body with jaguar and eagle tlahuiztli suits on one rig",
+          "References: Codex Mendoza, Florentine Codex"
+        ]
+      },
+      "animation": {
+        "items": [
+          {
+            "id": "parkour-pack",
+            "use": "crouch, pounce, land"
+          },
+          {
+            "id": "mixamo",
+            "use": "kneel"
+          }
+        ],
+        "custom": [
+          "War cry",
+          "Pin the captive"
+        ]
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "sonniss-2026",
+            "use": "padded landings"
+          }
+        ],
+        "custom": [
+          "War cry (voice actor)"
+        ]
+      },
+      "vfx": {
+        "items": [],
+        "custom": [
+          "Spot-pattern trail and ripple (shader)"
+        ]
+      }
+    },
+    {
+      "civ": "aztecs",
+      "piece": "rook",
+      "role": "War canoe (acalli)",
+      "model": {
+        "status": "kitbash",
+        "top": [
+          {
+            "id": "rowan-weapons",
+            "use": "Chimalli for the shield wall"
+          }
+        ],
+        "runner": [],
+        "accuracy": "No acalli asset exists. A flat-bottomed dugout is simple to build. Reuse the Pawn as paddlers.",
+        "fixes": [
+          "Model a flat-bottomed dugout hull (custom, about 2k tris)",
+          "Shield wall from the Weapon Pack",
+          "Two or three paddlers reuse the Pawn"
+        ]
+      },
+      "animation": {
+        "items": [],
+        "custom": [
+          "Paddle strokes (procedural or captured)"
+        ]
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "sonniss-2026",
+            "use": "paddle strokes, splash, drip"
+          },
+          {
+            "id": "nagual",
+            "use": "conch on the bow"
+          }
+        ],
+        "custom": [
+          "Shout"
+        ]
+      },
+      "vfx": {
+        "items": [],
+        "custom": [
+          "Water-shimmer strip (shader)",
+          "Wake trail",
+          "Ripples"
+        ]
+      }
+    },
+    {
+      "civ": "aztecs",
+      "piece": "bishop",
+      "role": "Priest with copal censer",
+      "model": {
+        "status": "pick",
+        "top": [
+          {
+            "id": "carl-priest",
+            "use": "Same base as the King, as a priest (simpler headdress, dark cloak)"
+          }
+        ],
+        "runner": [],
+        "accuracy": "A Mexica priest model. Keep it scholarly; no blood or sacrifice imagery (kit rule).",
+        "fixes": [
+          "Add a long-handled tlemaitl censer (custom)",
+          "Swap headdress and cloak so it reads apart from the King"
+        ]
+      },
+      "animation": {
+        "items": [
+          {
+            "id": "mixamo",
+            "use": "bow"
+          }
+        ],
+        "custom": [
+          "Censer swing"
+        ]
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "nagual",
+            "use": "conch"
+          },
+          {
+            "id": "loop-teponaztli",
+            "use": "teponaztli beat"
+          }
+        ],
+        "custom": [
+          "Ember hiss",
+          "Soft chant (licensed vocal)"
+        ]
+      },
+      "vfx": {
+        "items": [
+          {
+            "id": "stylized-smoke",
+            "use": "copal smoke"
+          }
+        ],
+        "custom": [
+          "Codex-style glyph outline (original art)"
+        ]
+      }
+    },
+    {
+      "civ": "aztecs",
+      "piece": "knight",
+      "role": "Eagle warrior (no horse)",
+      "model": {
+        "status": "gap",
+        "top": [
+          {
+            "id": "rowan-weapons",
+            "use": "Macuahuitl and chimalli props"
+          }
+        ],
+        "runner": [],
+        "accuracy": "No accurate rigged eagle warrior exists. The Daz outfit uses a Plains-style bonnet (forbidden by the kit) and the Sketchfab sculpt is a fantasy, likely AI-made mesh.",
+        "fixes": [
+          "Eagle tlahuiztli suit with cuauhtli helmet in the same commission as the Queen"
+        ]
+      },
+      "animation": {
+        "items": [
+          {
+            "id": "parkour-pack",
+            "use": "crouch-jump take-off, landing roll"
+          }
+        ],
+        "custom": [
+          "Wing sweep"
+        ]
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "sonniss-2026",
+            "use": "wind rush, feather rustle"
+          }
+        ],
+        "custom": [
+          "Eagle cry"
+        ]
+      },
+      "vfx": {
+        "items": [],
+        "custom": [
+          "Feather trail"
+        ]
+      }
+    },
+    {
+      "civ": "aztecs",
+      "piece": "pawn",
+      "role": "Commoner warrior",
+      "model": {
+        "status": "gap",
+        "top": [
+          {
+            "id": "rowan-weapons",
+            "use": "Macuahuitl and chimalli"
+          }
+        ],
+        "runner": [],
+        "accuracy": "The defining piece is the quilted cotton ichcahuipilli; no accurate rigged asset found.",
+        "fixes": [
+          "Commission an ichcahuipilli variant of the shared body",
+          "Unverified buys to check first: CGTrader 'Aztec warrior' ($20) and TurboSquid 'Aztec Warriors' ($58)",
+          "≤8k tris"
+        ]
+      },
+      "animation": {
+        "items": [
+          {
+            "id": "kev-basic",
+            "use": "march"
+          },
+          {
+            "id": "mixamo",
+            "use": "kneel"
+          }
+        ],
+        "custom": [
+          "Shield bash"
+        ]
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "sonniss-2026",
+            "use": "bare feet on stone, thump"
+          }
+        ],
+        "custom": [
+          "Shell rattle",
+          "Shout"
+        ]
+      },
+      "vfx": {
+        "items": [
+          {
+            "id": "unity-particle-pack",
+            "use": "dust"
+          }
+        ],
+        "custom": [
+          "Feather swirl for promotion"
+        ]
+      }
+    },
+    {
+      "civ": "japanese",
+      "piece": "king",
+      "role": "Daimyo",
+      "model": {
+        "status": "pick",
+        "top": [
+          {
+            "id": "albin-samurai",
+            "use": "Laced dō-maru with a sleeveless jinbaori surcoat"
+          }
+        ],
+        "runner": [
+          {
+            "id": "talkingdrums-samurai",
+            "use": "High-rank armour + custom jinbaori"
+          }
+        ],
+        "accuracy": "A jinbaori over laced armour fits a Sengoku commander. The crescent crest is closely tied to Date Masamune.",
+        "fixes": [
+          "Swap the crescent maedate and quatrefoil pattern for an original invented mon (kit rule)",
+          "Add a gunbai war fan (custom; rigid, not folding)",
+          "Full retopo to ~15k tris and bake (heavy source)"
+        ]
+      },
+      "animation": {
+        "items": [
+          {
+            "id": "kev-basic",
+            "use": "measured stride"
+          }
+        ],
+        "custom": [
+          "Fan snap open and point",
+          "Seiza kneel"
+        ]
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "sonica-taiko",
+            "use": "taiko"
+          },
+          {
+            "id": "sonniss-2026",
+            "use": "sandals on gravel, fan snap"
+          }
+        ],
+        "custom": [
+          "Horagai conch (record; no library found)"
+        ]
+      },
+      "vfx": {
+        "items": [
+          {
+            "id": "ink-slash",
+            "use": "ink stroke"
+          }
+        ],
+        "custom": [
+          "Ink-wash fade (dissolve)"
+        ]
+      }
+    },
+    {
+      "civ": "japanese",
+      "piece": "queen",
+      "role": "Samurai",
+      "model": {
+        "status": "pick",
+        "top": [
+          {
+            "id": "talkingdrums-samurai",
+            "use": "Armoured samurai with menpō; katana included"
+          }
+        ],
+        "runner": [
+          {
+            "id": "gggg-samurai",
+            "use": "Most detailed armour (check body requirement)"
+          },
+          {
+            "id": "unity-modular-samurai",
+            "use": "Unity-native modular pack (not seen)"
+          }
+        ],
+        "accuracy": "Lacquered dō, sode and kabuto fit the Sengoku.",
+        "fixes": [
+          "Pick an armour without a real clan crest",
+          "≤15k tris"
+        ]
+      },
+      "animation": {
+        "items": [
+          {
+            "id": "rapa-katana",
+            "use": "draw and sheathe (equip/unequip), cuts"
+          },
+          {
+            "id": "kev-basic",
+            "use": "fast low dash"
+          }
+        ],
+        "custom": [
+          "Iai draw-cut"
+        ]
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "boom-medieval",
+            "use": "blade ring"
+          },
+          {
+            "id": "sonniss-2026",
+            "use": "armour rattle, scabbard click"
+          }
+        ],
+        "custom": []
+      },
+      "vfx": {
+        "items": [
+          {
+            "id": "ink-slash",
+            "use": "ink-brush trail and split stroke"
+          }
+        ],
+        "custom": []
+      }
+    },
+    {
+      "civ": "japanese",
+      "piece": "rook",
+      "role": "Castle keep (tenshu)",
+      "model": {
+        "status": "pick",
+        "top": [
+          {
+            "id": "leartes-castle",
+            "use": "Detailed multi-tier keep on a stone base"
+          }
+        ],
+        "runner": [
+          {
+            "id": "hokugo-castle",
+            "use": "Low-poly keep on ishigaki, Unity-ready"
+          }
+        ],
+        "accuracy": "A plastered, tiled keep on ishigaki fits the 1570s onward.",
+        "fixes": [
+          "Extract the keep from the scene; reduce to ≤25k tris",
+          "Add loophole shutters, matchlock barrels and a nobori with an original mon (custom)"
+        ]
+      },
+      "animation": {
+        "items": [],
+        "custom": [
+          "Shutters and banner as PoseSteps"
+        ]
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "sonniss-2026",
+            "use": "wood clack, grinding stone, tile settle"
+          },
+          {
+            "id": "sonica-taiko",
+            "use": "taiko ×3"
+          }
+        ],
+        "custom": [
+          "Matchlock crackle"
+        ]
+      },
+      "vfx": {
+        "items": [
+          {
+            "id": "stylized-smoke",
+            "use": "matchlock smoke puffs"
+          },
+          {
+            "id": "unity-particle-pack",
+            "use": "gravel dust"
+          }
+        ],
+        "custom": [
+          "Gold glint"
+        ]
+      }
+    },
+    {
+      "civ": "japanese",
+      "piece": "bishop",
+      "role": "Warrior monk (sōhei)",
+      "model": {
+        "status": "kitbash",
+        "top": [
+          {
+            "id": "talkingdrums-samurai",
+            "use": "Base body"
+          }
+        ],
+        "runner": [
+          {
+            "id": "unity-modular-samurai",
+            "use": "Listing includes monks (not seen)"
+          }
+        ],
+        "accuracy": "No accurate sōhei asset found; the market's warrior monks are fantasy Shaolin types. A sōhei needs the kesa-zukin cowl, robes over armour, naginata and geta.",
+        "fixes": [
+          "Commission robes, kesa-zukin cowl and prayer beads",
+          "Add a naginata and geta"
+        ]
+      },
+      "animation": {
+        "items": [
+          {
+            "id": "mocap-spear",
+            "use": "naginata sweep"
+          },
+          {
+            "id": "mixamo",
+            "use": "bow"
+          }
+        ],
+        "custom": [
+          "Bead click",
+          "Palms together"
+        ]
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "sonniss-2026",
+            "use": "temple bell, bead click"
+          }
+        ],
+        "custom": [
+          "Soft sutra hum (licensed, respectful)"
+        ]
+      },
+      "vfx": {
+        "items": [
+          {
+            "id": "stylized-smoke",
+            "use": "incense"
+          }
+        ],
+        "custom": [
+          "Sound ripple along the diagonal (shader)"
+        ]
+      }
+    },
+    {
+      "civ": "japanese",
+      "piece": "knight",
+      "role": "Mounted archer",
+      "model": {
+        "status": "pick",
+        "top": [
+          {
+            "id": "talkingdrums-samurai",
+            "use": "Rider"
+          },
+          {
+            "id": "bear-viking-horse",
+            "use": "Small native-type horse (~130 cm)"
+          }
+        ],
+        "runner": [
+          {
+            "id": "necturus-horse-archer",
+            "use": "Complete rider + horse with mounted-archery clips"
+          }
+        ],
+        "accuracy": "Japanese horses of the period were small, which matches this build. Sengoku cavalry mostly moved to the spear from the 1530s (see flags).",
+        "fixes": [
+          "Swap to a kura saddle and abumi stirrups (custom)",
+          "Add an asymmetric yumi and a sashimono with an original mon",
+          "Rider + horse ≤25k tris"
+        ]
+      },
+      "animation": {
+        "items": [
+          {
+            "id": "necturus-horse-archer",
+            "use": "loose at the peak"
+          },
+          {
+            "id": "bear-viking-horse",
+            "use": "leap, land, wheel"
+          }
+        ],
+        "custom": []
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "boom-horses",
+            "use": "hoofbeats"
+          },
+          {
+            "id": "boom-medieval",
+            "use": "bow snap"
+          }
+        ],
+        "custom": [
+          "Kabura-ya whistle"
+        ]
+      },
+      "vfx": {
+        "items": [],
+        "custom": [
+          "Banner trail",
+          "Arrow streak",
+          "Whistle trail"
+        ]
+      }
+    },
+    {
+      "civ": "japanese",
+      "piece": "pawn",
+      "role": "Ashigaru",
+      "model": {
+        "status": "pick",
+        "top": [
+          {
+            "id": "talkingdrums-samurai",
+            "use": "Simple helmet + okegawa-dō builds"
+          },
+          {
+            "id": "maz-ashigaru",
+            "use": "Jingasa, yari, flags"
+          }
+        ],
+        "runner": [
+          {
+            "id": "unity-modular-samurai",
+            "use": "Unity-native (not seen)"
+          }
+        ],
+        "accuracy": "Jingasa, simple dō and a long yari fit Sengoku foot soldiers.",
+        "fixes": [
+          "Swap the helmet for a jingasa",
+          "Sashimono with an original mon",
+          "≤8k tris"
+        ]
+      },
+      "animation": {
+        "items": [
+          {
+            "id": "kev-basic",
+            "use": "march"
+          },
+          {
+            "id": "mocap-spear",
+            "use": "yari sweep"
+          },
+          {
+            "id": "mixamo",
+            "use": "kneel"
+          }
+        ],
+        "custom": []
+      },
+      "sfx": {
+        "items": [
+          {
+            "id": "sonniss-2026",
+            "use": "steps on gravel, armour rattle, clack"
+          }
+        ],
+        "custom": [
+          "Shout"
+        ]
+      },
+      "vfx": {
+        "items": [
+          {
+            "id": "unity-particle-pack",
+            "use": "gravel dust"
+          }
+        ],
+        "custom": [
+          "Ink swirl for promotion"
+        ]
+      }
+    }
+  ]
+}

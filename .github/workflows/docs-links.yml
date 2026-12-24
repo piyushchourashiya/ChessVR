@@ -1,0 +1,45 @@
+name: Docs links
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**/*.md"
+      - "docs/**"
+      - ".github/workflows/docs-links.yml"
+  pull_request:
+    paths:
+      - "**/*.md"
+      - "docs/**"
+      - ".github/workflows/docs-links.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  links:
+    name: Relative links and anchors
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      # Offline: only links between files in the repo, and #anchors, are checked.
+      # Store links are checked by `python -m asset_research linkcheck`, because
+      # stores often block automated requests and would make this job flaky.
+      # The two templates hold placeholder links such as #<anchor>.
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --offline
+            --include-fragments
+            --no-progress
+            --exclude-path docs/piece-clips/clip-template.md
+            --exclude-path docs/piece-clips/civ-kit-template.md
+            '**/*.md'
+          fail: true

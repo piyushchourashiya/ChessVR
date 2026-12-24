@@ -1,23 +1,76 @@
-# Asset research tools
+# asset-research
 
-These files are the source for the asset-pick docs. The Markdown in [docs/piece-clips/assets/](../../docs/piece-clips/assets/README.md) and [docs/game-assets/](../../docs/game-assets/README.md) is generated, so change a pick in the data files here and then rebuild. Don't edit the Markdown by hand.
+A small Python tool that validates ChessVR's asset-pick data and renders the asset docs and the asset board from it.
 
-## Files
-- `scripts/assets_data.py`: the picks for the 24 pilot pieces (models, animations, SFX, VFX) and the price helpers (`inr`, `usd`, `free`, `unknown`).
-- `scripts/game_assets_data.py`: everything else (surroundings, board sets, ambience, music, UI, XR tech, store art), plus the flags, gaps and rejected candidates.
-- `scripts/build_game_assets_docs.py`: builds both sets of docs, the board's data and the board page.
-- `scripts/build_assets_docs.py`: builds the piece docs on their own. It is also used as a module by the script above.
-- `scripts/board_template.html`: the page for the asset board.
-- `board/chessvr-asset-board.html`: the built board, a single page you can open in a browser. It has two tabs, Pieces and World & game.
-- `notes/`: research logs with source URLs, and the link-check results for both passes (as of 27 Nov 2026).
+- **Input:** the JSON in [data/asset-research/](../../data/asset-research/), described in [data/README.md](../../data/README.md).
+- **Output:** everything in [docs/asset-picks/](../../docs/asset-picks/): the Markdown for the [pieces](../../docs/asset-picks/pieces/README.md) and [world](../../docs/asset-picks/world/README.md) passes, and `board.html`, a single page with a Pieces tab and a World & game tab that you open in a browser.
 
-## Rebuild
-Python 3, standard library only. The script also checks the data (8 items per civ, 22 shared items, every pick id exists) and stops if something is wrong.
+The output is generated (each file starts with a "Generated" comment), so don't edit it by hand. Change the data, rebuild, and commit both. CI runs `check` and fails when they disagree.
+
+## Setup
+
+Python 3.12 or later. The tool uses the standard library only; the `dev` extra adds the schema check, tests and lint.
 
 ```sh
-python3 tools/asset-research/scripts/build_game_assets_docs.py /tmp/asset-build
-cp -R /tmp/asset-build/docs/. docs/
-cp /tmp/asset-build/board/chessvr-asset-board.html tools/asset-research/board/
+python3 -m venv .venv
+.venv/bin/pip install -e "tools/asset-research[dev]"
+source .venv/bin/activate
 ```
 
-Prices are as of the `AS_OF` date in each data file. Fab prices are in INR including 18% GST; other stores are in USD, converted at ₹95 per US$ for totals.
+## Commands
+
+Run these from anywhere inside the repo:
+
+| Command | Does |
+|---|---|
+| `python -m asset_research validate` | Checks the data against the JSON Schemas and the cross-file rules, then prints the counts and totals |
+| `python -m asset_research build` | Validates, then rewrites any generated file whose contents changed |
+| `python -m asset_research build --out DIR` | Writes under `DIR` instead (same relative paths), to preview a change |
+| `python -m asset_research check` | Fails with a diff if a committed file differs from what the data renders to. CI runs this |
+| `python -m asset_research urls` | Lists every external URL in the data and the docs |
+| `python -m asset_research linkcheck` | Requests every URL and rewrites `data/asset-research/linkcheck.csv` |
+
+`chessvr-assets` is the same CLI under a shorter name.
+
+Nothing is written if the data has errors. Every problem is reported with its file and location, for example:
+
+```
+error: data/asset-research/pieces/picks.json: britons.king: sfx.items: unknown asset id 'boom-medival'
+```
+
+## Changing a pick
+
+1. Edit the JSON. For a new store listing, add it to `pieces/assets.json` or `world/assets.json` under a new lower-case id, then refer to it as `{"id": "...", "use": "..."}` from `pieces/picks.json` or `world/items.json`.
+2. Run `python -m asset_research build`.
+3. Review the diff of the generated docs and commit the data and the docs together.
+
+Prices are as of each pass's `as_of` date. If you recheck prices, update `as_of` in that pass's `meta.json` too.
+
+## Code
+
+```
+src/asset_research/
+  cli.py            commands
+  model.py          loads the JSON into a typed Dataset (rejects duplicate keys)
+  schema.py         JSON Schema check (jsonschema)
+  validate.py       rules the schema can't express
+  money.py          price formatting and totals
+  render/pieces.py  the pieces docs and the board's Pieces tab
+  render/world.py   the world & game docs and the board's World & game tab
+  render/board.py   inlines the board data into templates/board.html
+  outputs.py        the list of generated files; build and check
+  links.py          URL collection and the link check
+tests/              pytest: money, schema, validation rules, CLI, and a golden test
+                    that the committed output matches the data
+```
+
+Run the checks CI runs:
+
+```sh
+cd tools/asset-research
+ruff check . && ruff format --check . && pytest
+```
+
+## Research notes
+
+The raw research logs from the two passes (26 and 27 Nov 2026) are in [docs/research/](../../docs/research/).

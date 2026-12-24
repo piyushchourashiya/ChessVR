@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pricing.schema.json",
+  "title": "Currency settings for cost estimates",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["usd_to_inr"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "usd_to_inr": { "type": "number", "exclusiveMinimum": 0, "description": "₹ per US$, used only to combine Fab (₹) and other-store (US$) totals." },
+    "note": { "type": "string" }
+  }
+}

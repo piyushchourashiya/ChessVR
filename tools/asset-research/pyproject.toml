@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chessvr-asset-research"
+version = "0.1.0"
+description = "Validate ChessVR's asset-pick data and render the asset docs and board from it."
+readme = "README.md"
+requires-python = ">=3.12"
+# The tool itself uses the standard library only.
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "jsonschema>=4.18",
+    "pytest>=8",
+    "ruff>=0.6",
+]
+
+[project.scripts]
+chessvr-assets = "asset_research.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+asset_research = ["templates/*.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+ignore = [
+    "E501",    # long lines: the renderers hold long Markdown templates
+    "RUF001",  # ambiguous unicode: the docs use ₹, ×, –, → and · on purpose
+    "RUF002",
+    "RUF003",
+]

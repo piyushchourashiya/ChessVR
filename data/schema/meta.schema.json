@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "meta.schema.json",
+  "title": "Research pass metadata",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["as_of"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "as_of": { "$ref": "defs.schema.json#/$defs/isoDate", "description": "The day the listings and prices were read. Prices are as shown on this day." },
+    "music_commission": {
+      "description": "World pass only: inputs for the music commission estimate.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["minutes", "usd_per_minute_low", "usd_per_minute_high"],
+      "properties": {
+        "minutes": { "type": "integer", "minimum": 1 },
+        "usd_per_minute_low": { "type": "integer", "minimum": 0 },
+        "usd_per_minute_high": { "type": "integer", "minimum": 0 },
+        "source": { "type": "string" }
+      }
+    }
+  }
+}

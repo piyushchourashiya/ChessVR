@@ -8,7 +8,7 @@ Copy this section once per piece into the civ's file. One sheet covers all three
 
 **Concept:** <one line: who this piece is and how it moves>
 **Base behaviour:** `<pawn.step | knight.leap | bishop.glide | rook.slide | queen.surge | king.stride>`
-**Reference:** [civ reference: <section>](../../aoe2-de-civilisations.md#<anchor>), plus any outside history source
+**Reference:** [civ reference: <section>](../../reference/aoe2-de-civilisations.md#<anchor>), plus any outside history source
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|

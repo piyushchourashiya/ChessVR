@@ -1,0 +1,838 @@
+{
+  "$schema": "../../schema/assets.schema.json",
+  "assets": {
+    "tales-medieval": {
+      "kind": "model",
+      "name": "Medieval Civilians & Soldiers",
+      "seller": "The Tales Factory",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/3fb90c8c-5383-476a-8a7c-fddd2b3f7ed0",
+      "price": {
+        "amount": 5879.13,
+        "currency": "INR",
+        "label": "sale −70%"
+      },
+      "alt": [
+        {
+          "store": "Unity Asset Store",
+          "url": "https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/medieval-civilians-soldiers-244651",
+          "price": {
+            "amount": 179.99,
+            "currency": "USD",
+            "label": "list price; same title, confirm publisher"
+          }
+        }
+      ],
+      "licence": "Fab Standard",
+      "formats": "Unity + Unreal",
+      "specs": "LOD0 7.8k–29.8k polys per character, 5 extra LODs; 4K/2K/1K textures; Humanoid rig; 52 ARKit face shapes; tabards, 10 helmets, 10 hats, longbow, crossbow, plate parts",
+      "check": "seen"
+    },
+    "bms-medieval": {
+      "kind": "model",
+      "name": "Medieval – Characters",
+      "seller": "BigMediumSmall",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/a7537685-1502-4c43-b294-92ff3cdb632f",
+      "price": {
+        "amount": 5443.4,
+        "currency": "INR",
+        "label": "sale −50%"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "Unreal 5.5+, FBX",
+      "specs": "3 modular knights (Control Rig), mounted riders and flag bearers as static meshes, 28 peasants; seller says not optimised for games",
+      "check": "seen"
+    },
+    "aed-archer": {
+      "kind": "model",
+      "name": "Medieval Archer",
+      "seller": "AEDanimation",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/77dde505-9425-45fc-915e-25af322d764d",
+      "price": {
+        "amount": 7076.04,
+        "currency": "INR",
+        "label": null
+      },
+      "licence": "UE Marketplace (legacy)",
+      "formats": "Unreal only",
+      "specs": "Modular archer, livery jupons, kettle hats, longbows; rating 3.5 (2 reviews)",
+      "check": "seen"
+    },
+    "vrimen-soldier": {
+      "kind": "model",
+      "name": "Medieval Soldier",
+      "seller": "VRIMEN",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/6bee09c4-2e47-43ad-a014-1ea5851c3e9b",
+      "price": {
+        "amount": 1959.49,
+        "currency": "INR",
+        "label": "sale −70%"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "Unreal only",
+      "specs": "113.5k tris; 4K/2K PBR; Epic skeleton; kettle hat, quilted gambeson, kite shield, mace",
+      "check": "seen"
+    },
+    "palasky-monk": {
+      "kind": "model",
+      "name": "Medieval Monk",
+      "seller": "Dary Palasky",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/423b2771-8c18-4134-b4b8-c9206f30e0ad",
+      "price": {
+        "amount": 1142.89,
+        "currency": "INR",
+        "label": "sale −70%"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "Unreal only",
+      "specs": "~38–42k tris; Epic skeleton; 50 face shapes; grey, black and brown habits",
+      "check": "seen"
+    },
+    "aspect-monks": {
+      "kind": "model",
+      "name": "Old Monks – Game Ready",
+      "seller": "AspectStudios",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/45905534-39d4-4f5f-a044-b407facc2282",
+      "price": {
+        "amount": 652.17,
+        "currency": "INR",
+        "label": "from"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "FBX, glTF/GLB, USDZ",
+      "specs": "Rigged; hooded and tonsured variants; older, simpler texturing",
+      "check": "seen"
+    },
+    "equilibrium-castle": {
+      "kind": "model",
+      "name": "Crusader Castle",
+      "seller": "ART EQUILIBRIUM",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/88630a68-8409-4c36-a0af-28defc0c5866",
+      "price": {
+        "amount": 1469.53,
+        "currency": "INR",
+        "label": "sale −70%"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "Unreal only",
+      "specs": "Modular castle: round crenellated drum towers, walls, citadel, props",
+      "check": "seen"
+    },
+    "ts-towers": {
+      "kind": "model",
+      "name": "Medieval Towers Pack – 5 Low Poly Game Ready Towers with LODs",
+      "seller": "TurboSquid seller",
+      "store": "TurboSquid",
+      "url": "https://www.turbosquid.com/3d-models/medieval-towers-pack-5-low-poly-game-ready-towers-with-lods-2636565",
+      "price": {
+        "amount": null,
+        "currency": null,
+        "label": "Price: check listing"
+      },
+      "licence": "TurboSquid Standard (check)",
+      "formats": "check listing",
+      "specs": "Round tower and gate tower with portcullis; 13,441 tris for all 5 at LOD0; LOD1 and collision",
+      "check": "unverified"
+    },
+    "bear-knight-horse": {
+      "kind": "model",
+      "name": "Knight Horse",
+      "seller": "3D Bear",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/26b59d43-f287-47cd-af0d-61f31f4bb3e9",
+      "price": {
+        "amount": 4953.23,
+        "currency": "INR",
+        "label": "sale −29%"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "Unreal, Blender, FBX",
+      "specs": "35 locomotion + 9 static + 7 additive + 44 rider clips; cloth caparison; separate plate barding; 7 coats",
+      "check": "seen"
+    },
+    "bear-viking-horse": {
+      "kind": "model",
+      "name": "The Viking Horse: Icelandic Horse with Rider Animations",
+      "seller": "3D Bear",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/65a2e113-9f11-4c89-bdca-088b78c9176d",
+      "price": {
+        "amount": 5334.3,
+        "currency": "INR",
+        "label": "sale −30%"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "Unreal, Unity, Blender",
+      "specs": "34 locomotion + 15 static + 5 additive + 49 rider clips (mount, dismount, rear, jumps); 10 coats; early-medieval tack",
+      "check": "seen"
+    },
+    "albin-samurai": {
+      "kind": "model",
+      "name": "Medieval Japanese Samurai Rigged",
+      "seller": "Albin BKB",
+      "store": "Superhive",
+      "url": "https://superhivemarket.com/products/medieval-japanese-samurai-rigged",
+      "price": {
+        "amount": 60.0,
+        "currency": "USD",
+        "label": null
+      },
+      "licence": "Royalty Free (no resale of parts)",
+      "formats": "Blender 3.1 (FBX/OBJ on other stores)",
+      "specs": "4K PBR, UDIM; rigged, no animations; very dense mesh (CGTrader copy lists ~4M polys)",
+      "check": "seen"
+    },
+    "talkingdrums-samurai": {
+      "kind": "model",
+      "name": "Samurai Warriors",
+      "seller": "TalkingDrums",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/8fda17b7-cdbb-4bb0-adc4-0731061a099b",
+      "price": {
+        "amount": 2612.76,
+        "currency": "INR",
+        "label": "sale −70%"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "Unreal only",
+      "specs": "Customisable body and armour parts; UE mannequin rig; NvCloth; katana and wakizashi; rating 4.0 (9)",
+      "check": "seen"
+    },
+    "gggg-samurai": {
+      "kind": "model",
+      "name": "Samurai Bundle",
+      "seller": "ggggahong",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/345e754f-4a07-434a-991a-151a6260c0e5",
+      "price": {
+        "amount": 13609.32,
+        "currency": "INR",
+        "label": "sale −50%"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "Unreal only",
+      "specs": "Modular high-end samurai armours; MetaHuman / Mannequin compatible (check whether a MetaHuman body is needed)",
+      "check": "seen"
+    },
+    "unity-modular-samurai": {
+      "kind": "model",
+      "name": "Modular Samurai: Japanese Warriors & Citizens",
+      "seller": "(publisher not shown)",
+      "store": "Unity Asset Store",
+      "url": "https://assetstore.unity.com/packages/3d/characters/humanoids/humans/modular-samurai-japanese-warriors-citizens-273864",
+      "price": {
+        "amount": 150.0,
+        "currency": "USD",
+        "label": null
+      },
+      "licence": "Unity Asset Store EULA",
+      "formats": "Unity",
+      "specs": "Listing claims many photoscanned, historically accurate parts; samurai, ronin, farmers, monks, merchants, lords",
+      "check": "unverified"
+    },
+    "leartes-castle": {
+      "kind": "model",
+      "name": "Feudal Japanese Castle Environment",
+      "seller": "Leartes Studios",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/041f2237-8123-4643-8c02-c5a6f3159da7",
+      "price": {
+        "amount": 2939.4,
+        "currency": "INR",
+        "label": "sale −70%"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "Unreal only",
+      "specs": "197 meshes incl. a multi-tier keep on a stone base; detailed tiles and plaster",
+      "check": "seen"
+    },
+    "hokugo-castle": {
+      "kind": "model",
+      "name": "Low Poly Japanese Castle Modular Pack",
+      "seller": "hokugo-wd",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/686d5155-38e8-4c45-9444-c037cfdbdc4d",
+      "price": {
+        "amount": 304.09,
+        "currency": "INR",
+        "label": null
+      },
+      "licence": "Fab (check listing)",
+      "formats": "Unity, FBX, GLB",
+      "specs": "33 models: keep on ishigaki, corner tower, gates, walls, moats; 1 m grid; simple textures",
+      "check": "seen"
+    },
+    "maz-ashigaru": {
+      "kind": "model",
+      "name": "Yari Ashigaru (Japanese Spear Foot Soldiers) Set",
+      "seller": "MAZ-010",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/17418fd3-a792-4030-9a97-c8847178a560",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "FBX, GLB/glTF, USDZ",
+      "specs": "Low-poly yari, jingasa hats and flags (props only, no bodies)",
+      "check": "listing"
+    },
+    "carl-priest": {
+      "kind": "model",
+      "name": "Aztec Priest",
+      "seller": "CharacterCarl (Carl-Christian Gehl)",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/501675c6-ba96-4887-bac7-d41f96069375",
+      "price": {
+        "amount": 2721.42,
+        "currency": "INR",
+        "label": "sale −50%"
+      },
+      "alt": [
+        {
+          "store": "CGTrader",
+          "url": "https://cgtrader.com/3d-models/character/man/aztec-priest-game-ready-model",
+          "price": {
+            "amount": 54.99,
+            "currency": "USD",
+            "label": "FBX + Maya + UE; royalty-free, no-AI licence"
+          }
+        }
+      ],
+      "licence": "UE Marketplace (legacy)",
+      "formats": "Unreal only on Fab; FBX on CGTrader",
+      "specs": "Maya rig on Epic skeleton + extra joints; 2K textures; turquoise-mosaic headdress, ear spools, beaded collar",
+      "check": "seen"
+    },
+    "rowan-weapons": {
+      "kind": "model",
+      "name": "Aztec Weapon Pack",
+      "seller": "rowanhopkins98",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/6462fa8a-50c6-4e6f-a48a-602822f7d5d0",
+      "price": {
+        "amount": 293.64,
+        "currency": "INR",
+        "label": "sale −70%"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "Unreal (+ .blend source)",
+      "specs": "11 melee weapons incl. macuahuitl and tepoztopilli, atlatl, bow (5 clips), 2 chimalli with step-fret designs and feather fringe; PBR 1–4K",
+      "check": "seen"
+    },
+    "as-mongol": {
+      "kind": "model",
+      "name": "Mongol (set)",
+      "seller": "A.S. 3Dmodels",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/f76c0a48-a882-4f47-b201-80660fbbc79a",
+      "price": {
+        "amount": 5987.24,
+        "currency": "INR",
+        "label": "from"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "Unreal only",
+      "specs": "UE4 skeleton; ~42k faces complete, 20–25k as assembled; 5 builds; 20 face shapes; 1 + 7 demo clips; seller: based on historical costume",
+      "check": "seen"
+    },
+    "isler-mongol": {
+      "kind": "model",
+      "name": "Mongol Warrior",
+      "seller": "ALPER ISLER",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/4581f55b-3fb6-4ec9-a296-a5a8f32e7504",
+      "price": {
+        "amount": 3265.27,
+        "currency": "INR",
+        "label": null
+      },
+      "licence": "UE Marketplace (legacy)",
+      "formats": "Unreal only",
+      "specs": "Unreal skeleton; customisable armour; animated bow, bowcase, quiver, sabre, shield, spear",
+      "check": "seen"
+    },
+    "unity-mongol": {
+      "kind": "model",
+      "name": "Mongol",
+      "seller": "Epaneshnikov Pavel (creation 3d models)",
+      "store": "Unity Asset Store",
+      "url": "https://assetstore.unity.com/packages/3d/characters/mongol-151005",
+      "price": {
+        "amount": 9.99,
+        "currency": "USD",
+        "label": null
+      },
+      "licence": "Unity Asset Store EULA",
+      "formats": "Unity, FBX",
+      "specs": "~12.7k tris body + helmet, shield, sword, spear; 4K/2K PBR; rigged; v1.0 (2019)",
+      "check": "seen"
+    },
+    "octagon-yurt": {
+      "kind": "model",
+      "name": "Medieval Turco Mongol Yurt Pack",
+      "seller": "OCTAGON GAME ASSETS",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/b643139b-e89e-4ddf-8470-2486cc353843",
+      "price": {
+        "amount": 3810.22,
+        "currency": "INR",
+        "label": "sale −50%"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "Unreal only",
+      "specs": "4 felt yurts, wheeled cart, trident-topped standards, chests, rugs",
+      "check": "seen"
+    },
+    "mmprops-yurt": {
+      "kind": "model",
+      "name": "Seven types of yurt (Ger) props",
+      "seller": "MM Props",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/d9049499-1563-4b26-ad18-dc8fe9f67a08",
+      "price": {
+        "amount": 7076.04,
+        "currency": "INR",
+        "label": "from"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "Unreal only",
+      "specs": "7 gers with interiors; no cart",
+      "check": "seen"
+    },
+    "nyi-ox": {
+      "kind": "model",
+      "name": "Bullock Ox Cattle",
+      "seller": "Nyi Nyi Tun",
+      "store": "Fab",
+      "url": "https://www.fab.com/listings/cd6c1177-c473-47a0-80d6-f46a9793e89a",
+      "price": {
+        "amount": 1959.27,
+        "currency": "INR",
+        "label": "sale −50%"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "FBX, GLB/glTF, Blend, Unreal",
+      "specs": "Bos taurus (no hump); 10.7k tris; 4K PBR; rigged; 14 clips incl. walk, run, idle, eat",
+      "check": "seen"
+    },
+    "necturus-horse-archer": {
+      "kind": "animation",
+      "name": "Adam Horseman Archer",
+      "seller": "mr.Necturus",
+      "store": "Unity Asset Store",
+      "url": "https://assetstore.unity.com/packages/3d/characters/humanoids/humans/adam-horseman-archer-64015",
+      "price": {
+        "amount": 60.0,
+        "currency": "USD",
+        "label": null
+      },
+      "alt": [
+        {
+          "store": "Fab",
+          "url": "https://www.fab.com/listings/d26bb70e-a979-48d6-b276-0ed64ce36d73",
+          "price": {
+            "amount": 3265.82,
+            "currency": "INR",
+            "label": "sale −50%, Unreal format"
+          }
+        }
+      ],
+      "licence": "Unity Asset Store EULA",
+      "formats": "Unity (Mecanim), 3ds Max source",
+      "specs": "Horse + archer rider with mounted-archery clips (take bow out, aim forward/back/left/right, fire loops, put bow back — clip names from the sister Eva listing; confirm)",
+      "check": "seen"
+    },
+    "necturus-knight-horseman": {
+      "kind": "animation",
+      "name": "Adam Knight Horseman",
+      "seller": "mr.Necturus",
+      "store": "Unity Asset Store",
+      "url": "https://assetstore.unity.com/packages/3d/characters/humanoids/humans/adam-knight-horseman-84712",
+      "price": {
+        "amount": 60.0,
+        "currency": "USD",
+        "label": null
+      },
+      "licence": "Unity Asset Store EULA",
+      "formats": "Unity",
+      "specs": "Mounted knight with 40 in-place horseman clips (walk, trot, gallop, jump onto horse); lance clips not confirmed",
+      "check": "unverified"
+    },
+    "malbers-hap": {
+      "kind": "animation",
+      "name": "Horse AnimSet Pro (Riding System)",
+      "seller": "MalberS Animations",
+      "store": "Unity Asset Store",
+      "url": "https://assetstore.unity.com/packages/3d/characters/animals/horse-animset-pro-riding-system-79902",
+      "price": {
+        "amount": 37.49,
+        "currency": "USD",
+        "label": "sale, list $74.99"
+      },
+      "licence": "Unity Asset Store EULA",
+      "formats": "Unity 6 (Built-in/URP/HDRP)",
+      "specs": "v4.5.3c (9 Nov 2026); 80+ horse clips, 132 rider clips; realistic horse; mounted bow/pistol/melee, no spear yet",
+      "check": "listing"
+    },
+    "kev-archer": {
+      "kind": "animation",
+      "name": "Human Archer Animations",
+      "seller": "Kevin Iglesias",
+      "store": "Unity Asset Store",
+      "url": "https://assetstore.unity.com/packages/3d/animations/human-archer-animations-182939",
+      "price": {
+        "amount": 24.0,
+        "currency": "USD",
+        "label": null
+      },
+      "licence": "Unity Asset Store EULA",
+      "formats": "Unity Humanoid",
+      "specs": "Draw, aim, loose, run-and-shoot; free sample version available",
+      "check": "listing"
+    },
+    "kev-basic": {
+      "kind": "animation",
+      "name": "Basic Motions",
+      "seller": "Kevin Iglesias",
+      "store": "Unity Asset Store",
+      "url": "https://assetstore.unity.com/packages/3d/animations/basic-motions-157744",
+      "price": {
+        "amount": null,
+        "currency": null,
+        "label": "Price: check listing"
+      },
+      "licence": "Unity Asset Store EULA",
+      "formats": "Unity Humanoid",
+      "specs": "Walks, runs, crouch idles, jumps, forward roll (root motion and in place)",
+      "check": "unverified"
+    },
+    "mocap-spear": {
+      "kind": "animation",
+      "name": "Spear MocapAnimPack",
+      "seller": "MoCap Online",
+      "store": "Unity Asset Store",
+      "url": "https://assetstore.unity.com/packages/3d/animations/spear-mocapanimpack-234022",
+      "price": {
+        "amount": 49.99,
+        "currency": "USD",
+        "label": null
+      },
+      "licence": "Unity EULA; MoCap Online royalty-free commercial",
+      "formats": "Unity Humanoid FBX",
+      "specs": "170 motion-captured spear clips + 32 aim offsets (thrusts, sweeps, guards)",
+      "check": "unverified"
+    },
+    "rapa-katana": {
+      "kind": "animation",
+      "name": "302 Feudal: Katana",
+      "seller": "Rapa Motion",
+      "store": "Fab",
+      "url": "https://forums.unrealengine.com/t/rapa-motion-302-feudal-katana-95-mocap-animations/2851470",
+      "price": {
+        "amount": null,
+        "currency": null,
+        "label": "Price: see Fab (linked from thread)"
+      },
+      "licence": "Fab (check listing)",
+      "formats": "FBX for Mixamo / UE5 Manny skeletons",
+      "specs": "95 human-mocap clips: 21 attacks, 20 blocks/parries, 16 dodges, 11 equip/unequip (draw/sheathe); no AI used; no named iai quick-draw",
+      "check": "listing"
+    },
+    "parkour-pack": {
+      "kind": "animation",
+      "name": "Parkour / free-running animation pack",
+      "seller": "(see listing)",
+      "store": "Unity Asset Store",
+      "url": "https://assetstore.unity.com/packages/slug/168090",
+      "price": {
+        "amount": 14.99,
+        "currency": "USD",
+        "label": null
+      },
+      "licence": "Unity Asset Store EULA",
+      "formats": "Unity Humanoid",
+      "specs": "Jump launch, mid-air, landing, landing into roll",
+      "check": "unverified"
+    },
+    "mixamo": {
+      "kind": "animation",
+      "name": "Mixamo",
+      "seller": "Adobe",
+      "store": "mixamo.com",
+      "url": "https://www.mixamo.com",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free"
+      },
+      "licence": "Free incl. commercial games",
+      "formats": "FBX (Unity Humanoid)",
+      "specs": "Kneel, bow, sit, march, idle and other basics",
+      "check": "listing"
+    },
+    "move-one": {
+      "kind": "animation",
+      "name": "Move One (single-iPhone mocap)",
+      "seller": "Move AI",
+      "store": "move.ai",
+      "url": "https://docs.move.ai/knowledge/move-one-pricing",
+      "price": {
+        "amount": 96.0,
+        "currency": "USD",
+        "label": "est. 2 months of Standard at $48/month"
+      },
+      "licence": "Check Move AI terms for shipped games",
+      "formats": "FBX",
+      "specs": "Markerless capture for moves no library has; Gen 1 uses 6 credits/s; Standard = 180 credits/month (~30 s)",
+      "check": "listing"
+    },
+    "sonniss-2026": {
+      "kind": "sfx",
+      "name": "GDC 2026 Game Audio Bundle",
+      "seller": "Sonniss",
+      "store": "sonniss.com",
+      "url": "https://sonniss.com/gameaudiogdc",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free"
+      },
+      "licence": "Royalty-free (read the bundle licence)",
+      "formats": "WAV",
+      "specs": "347+ files, 7.47 GB from 17 vendors: foley, impacts, water, fire, wind, animals",
+      "check": "listing"
+    },
+    "boom-medieval": {
+      "kind": "sfx",
+      "name": "Medieval Weapons (Designed / Construction Kit)",
+      "seller": "BOOM Library",
+      "store": "BOOM Library",
+      "url": "https://sound-ideas.com/Product/180/Medieval-Weapons-Sound-Effects-Library-Bundle",
+      "price": {
+        "amount": null,
+        "currency": null,
+        "label": "Price: check listing"
+      },
+      "licence": "BOOM perpetual royalty-free",
+      "formats": "WAV 24/96",
+      "specs": "Arrows, crossbows, swords, shields, armour; Construction Kit 760 files",
+      "check": "listing"
+    },
+    "boom-horses": {
+      "kind": "sfx",
+      "name": "HORSES",
+      "seller": "BOOM Library",
+      "store": "BOOM Library",
+      "url": "https://www.boomlibrary.com",
+      "price": {
+        "amount": null,
+        "currency": null,
+        "label": "Price: check listing"
+      },
+      "licence": "BOOM perpetual royalty-free",
+      "formats": "WAV",
+      "specs": "Hooves, whinnies, snorts (confirm contents on the store)",
+      "check": "unverified"
+    },
+    "era-medieval": {
+      "kind": "sfx",
+      "name": "ERA II Medieval Legends",
+      "seller": "Best Service",
+      "store": "Best Service",
+      "url": "https://www.bestservice.com",
+      "price": {
+        "amount": null,
+        "currency": null,
+        "label": "Price: check listing"
+      },
+      "licence": "Instrument EULA — confirm standalone SFX use",
+      "formats": "Sample library",
+      "specs": "War horns, brass (herald-style trumpets), reeds, drums for the herald call and tabor",
+      "check": "unverified"
+    },
+    "nagual": {
+      "kind": "sfx",
+      "name": "Nagual",
+      "seller": "MNTRA",
+      "store": "MNTRA",
+      "url": "https://www.soundonsound.com/reviews/mntra-nagual",
+      "price": {
+        "amount": null,
+        "currency": null,
+        "label": "Price: check listing"
+      },
+      "licence": "Instrument EULA — confirm standalone SFX use",
+      "formats": "Sample library",
+      "specs": "Recorded historic Mesoamerican instruments: conch trumpets, huehuetl, teponaztli, clay water flutes, ocarinas",
+      "check": "listing"
+    },
+    "voices-aztecs": {
+      "kind": "sfx",
+      "name": "Voices of the Aztecs",
+      "seller": "Q-Up Arts",
+      "store": "KVR",
+      "url": "https://kvraudio.com/product/voices-of-the-aztecs-by-q-up-arts",
+      "price": {
+        "amount": null,
+        "currency": null,
+        "label": "Price: check listing"
+      },
+      "licence": "Instrument EULA — confirm standalone SFX use",
+      "formats": "Sample library",
+      "specs": "Recorded in Mexico from archaeological instruments: water drums, wooden percussion, clay flutes, shell horn",
+      "check": "listing"
+    },
+    "loop-teponaztli": {
+      "kind": "sfx",
+      "name": "Teponaztli",
+      "seller": "Loopmasters",
+      "store": "Loopmasters",
+      "url": "https://www.loopmasters.com/genres/146-South-American/products/20823-Teponaztli",
+      "price": {
+        "amount": 19.95,
+        "currency": "USD",
+        "label": null
+      },
+      "licence": "100% royalty-free",
+      "formats": "WAV",
+      "specs": "630 teponaztli loops and hits",
+      "check": "listing"
+    },
+    "sonuscore-mongol": {
+      "kind": "sfx",
+      "name": "Mongolian Voices – Ancient Phrases",
+      "seller": "Sonuscore",
+      "store": "Plugin Boutique",
+      "url": "https://www.pluginboutique.com/products/11050-Mongolian-Voices-Ancient-Phrases",
+      "price": {
+        "amount": 99.99,
+        "currency": "USD",
+        "label": null
+      },
+      "licence": "Royalty-free (confirm standalone SFX use)",
+      "formats": "Sample library",
+      "specs": "Male, female and throat-singing phrases recorded with Mongolian singers",
+      "check": "listing"
+    },
+    "splice-mongol": {
+      "kind": "sfx",
+      "name": "Mongolian Strings and Throat Singing w/ Alexander Arkhincheev",
+      "seller": "Sonic Collective",
+      "store": "Splice",
+      "url": "https://www.splice.com/sounds/packs/sonic-collective/mongolian-strings-and-throat-singing-w-alexander-arkhincheev/overview",
+      "price": {
+        "amount": null,
+        "currency": null,
+        "label": "Splice subscription"
+      },
+      "licence": "Splice licence (confirm game SFX use)",
+      "formats": "WAV one-shots",
+      "specs": "Morin khuur and throat-singing one-shots",
+      "check": "listing"
+    },
+    "sonica-taiko": {
+      "kind": "sfx",
+      "name": "Japanese Taiko Percussion",
+      "seller": "Sonica Instruments",
+      "store": "Ableton Packs",
+      "url": "https://ableton.com/en/packs/japanese-taiko-percussion",
+      "price": {
+        "amount": null,
+        "currency": null,
+        "label": "Price: check listing"
+      },
+      "licence": "Pack licence — confirm game SFX use",
+      "formats": "Ableton pack / WAV",
+      "specs": "Multi-sampled taiko",
+      "check": "listing"
+    },
+    "ink-slash": {
+      "kind": "vfx",
+      "name": "Unity Game VFX – Ink Sword Slash (URP)",
+      "seller": "Eric Wang",
+      "store": "itch.io",
+      "url": "https://wangray0110.itch.io/unity-game-vfx-ink-sword-slashurp",
+      "price": {
+        "amount": 3.9,
+        "currency": "USD",
+        "label": "pay $3.90 or more"
+      },
+      "licence": "Commercial use allowed",
+      "formats": "Unity URP Particle System",
+      "specs": "Ink-brush slash with 4 variants; rotate and scale freely",
+      "check": "listing"
+    },
+    "urp-dissolve": {
+      "kind": "vfx",
+      "name": "Unity 6: URP Dissolve Shader Package",
+      "seller": "dirtycookstudio",
+      "store": "itch.io",
+      "url": "https://dirtycookstudio.itch.io/unity-dissolve-shader",
+      "price": {
+        "amount": 12.0,
+        "currency": "USD",
+        "label": "$12 or more"
+      },
+      "licence": "See itch page",
+      "formats": "Unity 6 URP Shader Graph",
+      "specs": "Object dissolve for the defeat-beat fades (feathers, ink, smoke, gold dust)",
+      "check": "listing"
+    },
+    "vefects-fire": {
+      "kind": "vfx",
+      "name": "Free Fire VFX (URP)",
+      "seller": "Vefects",
+      "store": "itch.io",
+      "url": "https://vefects.itch.io/free-fire-vfx-unity-urp",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Name your price"
+      },
+      "licence": "See itch page",
+      "formats": "Unity URP",
+      "specs": "Fire, fire-with-smoke and simple fire variants (beacon)",
+      "check": "listing"
+    },
+    "stylized-smoke": {
+      "kind": "vfx",
+      "name": "Free Stylized Smoke Effects Pack",
+      "seller": "(see listing)",
+      "store": "Unity Asset Store",
+      "url": "https://assetstore.unity.com/packages/vfx/particles/fire-explosions/free-stylized-smoke-effects-pack-226406",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free"
+      },
+      "licence": "Unity Asset Store EULA",
+      "formats": "Unity (legacy shader, any pipeline)",
+      "specs": "4 smoke prefabs for copal, juniper, incense and matchlock puffs",
+      "check": "listing"
+    },
+    "unity-particle-pack": {
+      "kind": "vfx",
+      "name": "Particle Pack",
+      "seller": "Unity Technologies",
+      "store": "Unity",
+      "url": "https://assetstore.unity.com/packages/p/particle-pack-127325",
+      "price": {
+        "amount": 0.0,
+        "currency": null,
+        "label": "Free"
+      },
+      "licence": "Unity Companion Licence",
+      "formats": "Unity (check URP support)",
+      "specs": "Official fire, smoke, dust and dissolve samples (v3.1)",
+      "check": "listing"
+    }
+  }
+}

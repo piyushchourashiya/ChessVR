@@ -7,7 +7,7 @@ Framework: [README](../README.md) · Templates: [civ kit](../civ-kit-template.md
 | Field | Value |
 |---|---|
 | **Period** | c. 1270–1420, from Edward I's Welsh and Scottish wars to Agincourt |
-| **Civ reference** | [Britons](../../aoe2-de-civilisations.md#britons) · region group: Western & Mediterranean Europe |
+| **Civ reference** | [Britons](../../reference/aoe2-de-civilisations.md#britons) · region group: Western & Mediterranean Europe |
 | **Palette** | Heraldic red `#A3262A`, gold `#C9A227`, accent oak brown `#6B4A2B`. Black side: darker red with iron trim. White side: brighter red with gold trim |
 | **Materials** | Limestone, mail and early plate, wool surcoats, oak, goose-feather fletching |
 | **Architecture motif** | Edwardian concentric castle towers (round towers, arrow slits, portcullis) |
@@ -30,7 +30,7 @@ Framework: [README](../README.md) · Templates: [civ kit](../civ-kit-template.md
 
 **Concept:** A crowned king in a lion surcoat who carries the royal banner and walks one stately step.
 **Base behaviour:** `king.stride`
-**Reference:** [Britons: Campaigns (Edward Longshanks)](../../aoe2-de-civilisations.md#britons)
+**Reference:** [Britons: Campaigns (Edward Longshanks)](../../reference/aoe2-de-civilisations.md#britons)
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|
@@ -52,7 +52,7 @@ Framework: [README](../README.md) · Templates: [civ kit](../civ-kit-template.md
 
 **Concept:** A longbowman who looses high volleys. The piece runs beneath its own arrow arc.
 **Base behaviour:** `queen.surge`
-**Reference:** [Britons: Focus (foot archers), Unique unit](../../aoe2-de-civilisations.md#britons), plus longbow history
+**Reference:** [Britons: Focus (foot archers), Unique unit](../../reference/aoe2-de-civilisations.md#britons), plus longbow history
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|
@@ -74,7 +74,7 @@ Framework: [README](../README.md) · Templates: [civ kit](../civ-kit-template.md
 
 **Concept:** A round stone tower with arrow slits and a portcullis that grinds along its file or rank.
 **Base behaviour:** `rook.slide`
-**Reference:** [Britons: Unique technologies (Warwolf, Yeomen towers)](../../aoe2-de-civilisations.md#britons), plus Edwardian castles
+**Reference:** [Britons: Unique technologies (Warwolf, Yeomen towers)](../../reference/aoe2-de-civilisations.md#britons), plus Edwardian castles
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|
@@ -96,7 +96,7 @@ Framework: [README](../README.md) · Templates: [civ kit](../civ-kit-template.md
 
 **Concept:** A monk carrying an illuminated manuscript whose golden letters trail along the diagonal.
 **Base behaviour:** `bishop.glide`
-**Reference:** [Britons: Historical background](../../aoe2-de-civilisations.md#britons), plus English monastic scriptoria
+**Reference:** [Britons: Historical background](../../reference/aoe2-de-civilisations.md#britons), plus English monastic scriptoria
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|
@@ -118,7 +118,7 @@ Framework: [README](../README.md) · Templates: [civ kit](../civ-kit-template.md
 
 **Concept:** A knight in a heraldic surcoat on a barded destrier, leaping the L with his lance couched.
 **Base behaviour:** `knight.leap`
-**Reference:** [Britons: Historical background](../../aoe2-de-civilisations.md#britons)
+**Reference:** [Britons: Historical background](../../reference/aoe2-de-civilisations.md#britons)
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|
@@ -140,7 +140,7 @@ Framework: [README](../README.md) · Templates: [civ kit](../civ-kit-template.md
 
 **Concept:** A shire levy in a padded jack with a bill (a hooked polearm) who marches forward.
 **Base behaviour:** `pawn.step`
-**Reference:** [Britons: Region & era](../../aoe2-de-civilisations.md#britons)
+**Reference:** [Britons: Region & era](../../reference/aoe2-de-civilisations.md#britons)
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|

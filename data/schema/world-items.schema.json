@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "world-items.schema.json",
+  "title": "World & game items: per-civ items, shared items, store art and the unsourced lists",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["item_types", "civ_items", "shared_items", "online", "not_recommended", "store_art"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "item_types": {
+      "description": "The items every civ needs, in display order.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "tier"],
+        "properties": {
+          "id": { "$ref": "defs.schema.json#/$defs/slug" },
+          "name": { "$ref": "defs.schema.json#/$defs/text" },
+          "tier": { "$ref": "#/$defs/tier" }
+        }
+      }
+    },
+    "civ_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["civ", "item", "summary", "status", "top", "runner", "custom", "accuracy", "fixes"],
+        "properties": {
+          "civ": { "$ref": "defs.schema.json#/$defs/slug" },
+          "item": { "$ref": "defs.schema.json#/$defs/slug" },
+          "summary": { "$ref": "defs.schema.json#/$defs/text" },
+          "status": { "$ref": "#/$defs/status" },
+          "top": { "$ref": "defs.schema.json#/$defs/refs" },
+          "runner": { "$ref": "defs.schema.json#/$defs/refs" },
+          "custom": { "$ref": "defs.schema.json#/$defs/texts" },
+          "accuracy": { "type": "string" },
+          "fixes": { "$ref": "defs.schema.json#/$defs/texts" }
+        }
+      }
+    },
+    "shared_items": {
+      "description": "Items shared by all civs, in display order. Rows with the same group are shown together.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["group", "item", "name", "tier", "status", "why", "top", "runner", "custom"],
+        "properties": {
+          "group": { "$ref": "defs.schema.json#/$defs/text" },
+          "item": { "$ref": "defs.schema.json#/$defs/slug" },
+          "name": { "$ref": "defs.schema.json#/$defs/text" },
+          "tier": { "$ref": "#/$defs/tier" },
+          "status": { "$ref": "#/$defs/status" },
+          "why": { "$ref": "defs.schema.json#/$defs/text" },
+          "top": { "$ref": "defs.schema.json#/$defs/refs" },
+          "runner": { "$ref": "defs.schema.json#/$defs/refs" },
+          "custom": { "$ref": "defs.schema.json#/$defs/texts" }
+        }
+      }
+    },
+    "online": { "$ref": "defs.schema.json#/$defs/texts", "description": "Tier-3 online-play items: listed, not sourced." },
+    "not_recommended": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "why"],
+        "properties": { "name": { "$ref": "defs.schema.json#/$defs/text" }, "why": { "$ref": "defs.schema.json#/$defs/text" } }
+      }
+    },
+    "store_art": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["asset", "size", "rules"],
+        "properties": {
+          "asset": { "$ref": "defs.schema.json#/$defs/text" },
+          "size": { "$ref": "defs.schema.json#/$defs/text" },
+          "rules": { "$ref": "defs.schema.json#/$defs/text" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "tier": { "enum": [1, 2, 3], "description": "1 = first playable build; 2 = needed to ship on the store; 3 = later (online play)." },
+    "status": { "enum": ["pick", "kitbash", "make", "gap"], "description": "pick = ready; kitbash = bought or free parts plus small custom work; make = built in-house from free inputs; gap = commission, or design first." }
+  }
+}

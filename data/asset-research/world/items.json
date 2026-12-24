@@ -1,0 +1,1231 @@
+{
+  "$schema": "../../schema/world-items.schema.json",
+  "item_types": [
+    {
+      "id": "near",
+      "name": "Near field (table, seat, ground)",
+      "tier": 1
+    },
+    {
+      "id": "mid",
+      "name": "Mid field, 3–30 m",
+      "tier": 1
+    },
+    {
+      "id": "far",
+      "name": "Far backdrop and sky",
+      "tier": 1
+    },
+    {
+      "id": "board",
+      "name": "Board set",
+      "tier": 1
+    },
+    {
+      "id": "ambience",
+      "name": "Ambient bed",
+      "tier": 1
+    },
+    {
+      "id": "emblem",
+      "name": "Emblem artwork",
+      "tier": 1
+    },
+    {
+      "id": "card",
+      "name": "Civ-select card",
+      "tier": 1
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "tier": 2
+    }
+  ],
+  "civ_items": [
+    {
+      "civ": "britons",
+      "item": "near",
+      "summary": "Trestle table and bench (Karokami) on turf",
+      "status": "kitbash",
+      "top": [
+        {
+          "id": "karokami-table",
+          "use": "Trestle table and bench; the stool is optional"
+        },
+        {
+          "id": "polyhaven-textures",
+          "use": "Turf and soil: grass_ground, forest_ground_04"
+        }
+      ],
+      "runner": [
+        {
+          "id": "milanese-trestle",
+          "use": "Table only, 17.7k tris"
+        }
+      ],
+      "custom": [
+        "Turf edge around the table"
+      ],
+      "accuracy": "Trestle tables and benches were everyday medieval furniture. The listing models 15th-century carpentry, at the end of the kit's period.",
+      "fixes": [
+        "Recolour the wood to oak brown (#6B4A2B).",
+        "Bake one 2K set and keep the near field within budget."
+      ]
+    },
+    {
+      "civ": "britons",
+      "item": "mid",
+      "summary": "Hedgerow cards and English oaks",
+      "status": "kitbash",
+      "top": [
+        {
+          "id": "hk-hedgerow",
+          "use": "Hedge shapes, baked to cards"
+        },
+        {
+          "id": "yagiz-oak",
+          "use": "Oaks, about 8–10k tris each"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "Hedge cards and impostors baked from the hedgerow pack"
+      ],
+      "accuracy": "Hedged fields and oaks fit the kit. The hedgerow pack includes cotoneaster, a garden shrub introduced to Britain in the 19th century.",
+      "fixes": [
+        "Leave out the cotoneaster; use mixed native shrubs (hawthorn, blackthorn, hazel, holly).",
+        "The source bushes are 5k–130k tris: bake them to alpha cards."
+      ]
+    },
+    {
+      "civ": "britons",
+      "item": "far",
+      "summary": "Rendered vista: real terrain, Edwardian-style castle, sky",
+      "status": "kitbash",
+      "top": [
+        {
+          "id": "copernicus-dem",
+          "use": "Real rolling terrain, e.g. the Welsh Marches"
+        },
+        {
+          "id": "equilibrium-castle",
+          "use": "Distant castle (the Rook pick, reused)"
+        },
+        {
+          "id": "ph-sky-britons",
+          "use": "Partly cloudy sky"
+        }
+      ],
+      "runner": [
+        {
+          "id": "freshcan-medieval",
+          "use": "Ready-made rolling hills, fields and river, but Central European"
+        }
+      ],
+      "custom": [
+        "Render the vista in Blender into a 360° cubemap at seated eye height"
+      ],
+      "accuracy": "The castle should read as Edwardian and concentric (Harlech, Beaumaris): round towers, a twin-towered gatehouse, a low outer wall.",
+      "fixes": [
+        "Arrange the Crusader Castle towers into a concentric plan.",
+        "No roads, pylons or modern field drains in the terrain."
+      ]
+    },
+    {
+      "civ": "britons",
+      "item": "board",
+      "summary": "In-house: oak and limestone, round-tower frame",
+      "status": "make",
+      "top": [
+        {
+          "id": "polyhaven-textures",
+          "use": "oak_veneer_01 squares; medieval_blocks_02 and castle_wall_slates for the frame"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "Model the board and a round-tower frame in-house"
+      ],
+      "accuracy": "Limestone and oak are kit materials.",
+      "fixes": [
+        "Keep light and dark squares clearly different at 2 m."
+      ]
+    },
+    {
+      "civ": "britons",
+      "item": "ambience",
+      "summary": "Free wind beds, rooks, one tolled bell",
+      "status": "kitbash",
+      "top": [
+        {
+          "id": "sonniss-2026",
+          "use": "Wind and grass beds from the GDC bundles (already picked)"
+        },
+        {
+          "id": "freesound-rooks",
+          "use": "Rook-colony one-shots"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "A single far-off church bell, tolled (record or license)"
+      ],
+      "accuracy": "Use one tolled or swing-chimed bell. Full-circle change ringing began around 1600, after the period.",
+      "fixes": [
+        "Check every recording for traffic, aircraft and modern bells."
+      ]
+    },
+    {
+      "civ": "britons",
+      "item": "emblem",
+      "summary": "In-house: three gold lions on red",
+      "status": "make",
+      "top": [],
+      "runner": [],
+      "custom": [
+        "Vector art of three gold lions passant guardant on red, drawn fresh"
+      ],
+      "accuracy": "The kit asks for three lions only. From 1340 Edward III quartered them with the French lilies, so the plain arms are a simplification.",
+      "fixes": [
+        "Keep the drawing original, and well clear of the England football badge, which is a registered trademark."
+      ]
+    },
+    {
+      "civ": "britons",
+      "item": "card",
+      "summary": "In-house; Texturina display font",
+      "status": "make",
+      "top": [
+        {
+          "id": "font-texturina",
+          "use": "Display font"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "Emblem, name, an original blurb that cites the civ reference and history sources, and a render of the six pieces"
+      ],
+      "accuracy": "Textura blackletter matches 14th-century English manuscripts.",
+      "fixes": []
+    },
+    {
+      "civ": "britons",
+      "item": "music",
+      "summary": "Commission; ERA II samples as input",
+      "status": "gap",
+      "top": [
+        {
+          "id": "era-medieval",
+          "use": "Sample source for the composer (already picked)"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "Commission a civ theme, match bed, win cue and loss cue (about 6 minutes)"
+      ],
+      "accuracy": "Period instruments: shawm, bagpipe, pipe and tabor, gittern, citole, psaltery, harp, fiddle, nakers, straight trumpets.",
+      "fixes": [
+        "Avoid Renaissance pieces in libraries, such as 16th-century dances."
+      ]
+    },
+    {
+      "civ": "mongols",
+      "item": "near",
+      "summary": "Raised dais, low table, rugs from the yurt pack",
+      "status": "kitbash",
+      "top": [
+        {
+          "id": "octagon-yurt",
+          "use": "Rugs, chests and seats for the dais (the Rook pick, reused)"
+        },
+        {
+          "id": "ambientcg",
+          "use": "Felt (Fabric034) and leather (Leather037)"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "A low table and a raised wooden dais (simple models)"
+      ],
+      "accuracy": "Mongol rulers sat on raised couches or platforms in the ger, so a raised dais is believable at chair height.",
+      "fixes": [
+        "Leave out the pack's Turkish coffee set (coffee came centuries later) and its balbal statues (pre-Mongol Turkic memorials)."
+      ]
+    },
+    {
+      "civ": "mongols",
+      "item": "mid",
+      "summary": "Steppe grass (FreshCan), ger camp, herd impostors",
+      "status": "kitbash",
+      "top": [
+        {
+          "id": "freshcan-steppe",
+          "use": "Steppe grass and plant atlases"
+        },
+        {
+          "id": "octagon-yurt",
+          "use": "Ger camp (reused)"
+        },
+        {
+          "id": "bear-viking-horse",
+          "use": "Distant herd as baked impostors (reused)"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "Flipbook impostors for the herd"
+      ],
+      "accuracy": "Open, nearly treeless steppe of feather grass and wormwood. The pack's plant atlases are Anatolian.",
+      "fixes": [
+        "Delete the pack's poplars, willows and lake.",
+        "Check that the grasses read as feather-grass steppe."
+      ]
+    },
+    {
+      "civ": "mongols",
+      "item": "far",
+      "summary": "Rendered vista: Orkhon-valley terrain, big sky",
+      "status": "kitbash",
+      "top": [
+        {
+          "id": "copernicus-dem",
+          "use": "Real terrain, e.g. the Orkhon valley near Karakorum"
+        },
+        {
+          "id": "megascans-rocky-steppe",
+          "use": "Ground surface"
+        },
+        {
+          "id": "ph-sky-mongols",
+          "use": "Big clear sky"
+        }
+      ],
+      "runner": [
+        {
+          "id": "freshcan-steppe",
+          "use": "Its 4×4 km map with background mountains"
+        }
+      ],
+      "custom": [
+        "Render into a 360° cubemap"
+      ],
+      "accuracy": "Karakorum became the capital in 1235, inside the period.",
+      "fixes": [
+        "No roads, power lines or fences."
+      ]
+    },
+    {
+      "civ": "mongols",
+      "item": "board",
+      "summary": "In-house: birch, felt and leather, lattice frame",
+      "status": "make",
+      "top": [
+        {
+          "id": "ambientcg",
+          "use": "Birch (Wood090A), felt (Fabric034)"
+        },
+        {
+          "id": "polyhaven-textures",
+          "use": "leather_red_02 for saddle-red trim"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "Ger-lattice (khana) frame"
+      ],
+      "accuracy": "Felt, birch and leather are kit materials.",
+      "fixes": []
+    },
+    {
+      "civ": "mongols",
+      "item": "ambience",
+      "summary": "Wind beds, herd sounds (BOOM, reused)",
+      "status": "kitbash",
+      "top": [
+        {
+          "id": "sonniss-2026",
+          "use": "Wind and grass beds"
+        },
+        {
+          "id": "boom-horses",
+          "use": "Distant herd, snorts and whinnies (reused)"
+        },
+        {
+          "id": "freesound-anatolia-wind",
+          "use": "Open-grassland wind"
+        }
+      ],
+      "runner": [],
+      "custom": [],
+      "accuracy": "Borrowed grassland beds often carry American prairie birds and insects.",
+      "fixes": [
+        "Check every bed for species that don't live on the Mongolian steppe."
+      ]
+    },
+    {
+      "civ": "mongols",
+      "item": "emblem",
+      "summary": "In-house tug emblem; 3D standards reused",
+      "status": "make",
+      "top": [
+        {
+          "id": "octagon-yurt",
+          "use": "Trident-topped standards for the 3D tug (reused)"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "Vector tug emblem for UI and banners"
+      ],
+      "accuracy": "The horsetail standard (tug) is the kit's emblem. Show it as a standard, not a flag with invented symbols.",
+      "fixes": [
+        "Check the number of tails against sources before fixing a design."
+      ]
+    },
+    {
+      "civ": "mongols",
+      "item": "card",
+      "summary": "In-house; title in traditional Mongolian script",
+      "status": "make",
+      "top": [
+        {
+          "id": "font-noto-mongolian",
+          "use": "Civ name in traditional Mongolian script"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "Pre-render the script titles as art: TextMeshPro can't shape or stack Mongolian"
+      ],
+      "accuracy": "The Uyghur-derived Mongolian script was adopted in 1204, inside the period.",
+      "fixes": [
+        "Never use Cyrillic, which Mongolia adopted in the 1940s."
+      ]
+    },
+    {
+      "civ": "mongols",
+      "item": "music",
+      "summary": "Commission; Mongolian voice samples as input",
+      "status": "gap",
+      "top": [
+        {
+          "id": "sonuscore-mongol",
+          "use": "Sample source (already picked)"
+        },
+        {
+          "id": "splice-mongol",
+          "use": "Throat singing and strings (already picked)"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "Commission with a throat singer and frame drum"
+      ],
+      "accuracy": "Throat singing is old but thinly documented for the 13th century, and the horsehead fiddle's modern form is 20th-century.",
+      "fixes": [
+        "Keep to voice, frame drum and a simple two-string fiddle."
+      ]
+    },
+    {
+      "civ": "aztecs",
+      "item": "near",
+      "summary": "Custom platform, reed mat and icpalli seat",
+      "status": "kitbash",
+      "top": [
+        {
+          "id": "polyhaven-textures",
+          "use": "white_stucco, volcanic_rock_tiles, farm_soil"
+        },
+        {
+          "id": "ambientcg",
+          "use": "Wicker (Wicker013) for the reed mat"
+        },
+        {
+          "id": "oleksiy-cattails",
+          "use": "Cattails at the plot edge"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "Raised stone platform, reed mat (petate) and icpalli seat (simple models)"
+      ],
+      "accuracy": "Mexica rulers sat on the icpalli, a high-backed reed seat. A raised platform keeps the board at chair height.",
+      "fixes": [
+        "Model the icpalli from codex drawings."
+      ]
+    },
+    {
+      "civ": "aztecs",
+      "item": "mid",
+      "summary": "Cattails, maize, ahuejote willows (adapted)",
+      "status": "kitbash",
+      "top": [
+        {
+          "id": "oleksiy-cattails",
+          "use": "Cattails (tule) along the canals"
+        },
+        {
+          "id": "3dtree-maize",
+          "use": "Maize on the chinampas"
+        }
+      ],
+      "runner": [
+        {
+          "id": "albenque-wetland",
+          "use": "Low-poly cattails and water-lilies with LODs (one poor review)"
+        },
+        {
+          "id": "oleksiy-phragmites",
+          "use": "Common reeds"
+        }
+      ],
+      "custom": [
+        "Ahuejote willows (Salix bonplandiana), adapted from a columnar willow or poplar model"
+      ],
+      "accuracy": "Chinampas were edged with ahuejote willows. Mexica maize was a mix of landraces with varied cob colours, not uniform modern corn.",
+      "fixes": [
+        "Vary plant heights and ears so the maize doesn't look like a modern field."
+      ]
+    },
+    {
+      "civ": "aztecs",
+      "item": "far",
+      "summary": "Thomas Kole's Tenochtitlan, rendered (CC BY)",
+      "status": "pick",
+      "top": [
+        {
+          "id": "kole-tenochtitlan",
+          "use": "Tenochtitlan, causeways and lake, rendered into a 360° cubemap"
+        },
+        {
+          "id": "ph-sky-aztecs",
+          "use": "Clear midday sky"
+        }
+      ],
+      "runner": [],
+      "custom": [],
+      "accuracy": "Built with input from Aztec specialists. The twin-shrine pyramid stays in the distance, as the kit requires.",
+      "fixes": [
+        "Credit Thomas Kole (CC BY 4.0).",
+        "Don't feed the file or its renders to AI tools (the author's condition).",
+        "Check that Popocatépetl and Iztaccíhuatl sit on the south-east horizon.",
+        "Email the author to confirm game use."
+      ]
+    },
+    {
+      "civ": "aztecs",
+      "item": "board",
+      "summary": "In-house: basalt and stucco, causeway frame",
+      "status": "make",
+      "top": [
+        {
+          "id": "polyhaven-textures",
+          "use": "volcanic_rock_tiles (basalt) and white_stucco"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "Causeway-and-canal frame"
+      ],
+      "accuracy": "Basalt and painted stucco are kit materials.",
+      "fixes": []
+    },
+    {
+      "civ": "aztecs",
+      "item": "ambience",
+      "summary": "Water and reed beds, paddles, valley birds",
+      "status": "kitbash",
+      "top": [
+        {
+          "id": "sonniss-2026",
+          "use": "Water lapping and reed beds"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "Canoe paddle strokes (record, or reuse the paddle SFX)",
+        "Lake birds of the Valley of Mexico"
+      ],
+      "accuracy": "Tropical lowland recordings (e.g. Yucatán) have the wrong birds for a highland lake.",
+      "fixes": [
+        "Check every bird call against the valley's species."
+      ]
+    },
+    {
+      "civ": "aztecs",
+      "item": "emblem",
+      "summary": "In-house chimalli designs from codex models",
+      "status": "make",
+      "top": [
+        {
+          "id": "rowan-weapons",
+          "use": "Its step-fret chimalli textures as a starting point (reused)"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "Original codex-inspired chimalli designs (vector)"
+      ],
+      "accuracy": "Base the designs on the shields in the Codex Mendoza's tribute pages without copying them.",
+      "fixes": []
+    },
+    {
+      "civ": "aztecs",
+      "item": "card",
+      "summary": "In-house; codex-style frame, UI font",
+      "status": "make",
+      "top": [
+        {
+          "id": "font-noto-sans",
+          "use": "UI font"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "Codex-style frame drawn in-house; Nahuatl names in standard spellings"
+      ],
+      "accuracy": "There was no alphabetic writing before contact, so avoid novelty 'Aztec' fonts.",
+      "fixes": []
+    },
+    {
+      "civ": "aztecs",
+      "item": "music",
+      "summary": "Commission; teponaztli and huehuetl loops as input",
+      "status": "gap",
+      "top": [
+        {
+          "id": "loop-teponaztli",
+          "use": "Teponaztli loops (already picked)"
+        },
+        {
+          "id": "huehuetl-loops",
+          "use": "Huehuetl loops"
+        },
+        {
+          "id": "voices-aztecs",
+          "use": "Recorded from artefacts (already picked)"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "Commission with players of conch, clay flutes, rattles, huehuetl and teponaztli"
+      ],
+      "accuracy": "No string instruments existed. Leave out the skull 'death whistle', which is sensational and clashes with the kit's ban on sacrifice imagery.",
+      "fixes": []
+    },
+    {
+      "civ": "japanese",
+      "item": "near",
+      "summary": "Japanese War Camp: curtains, stools, table",
+      "status": "pick",
+      "top": [
+        {
+          "id": "edo-war-camp",
+          "use": "Camp curtains, stools, table, nobori, braziers"
+        },
+        {
+          "id": "polyhaven-textures",
+          "use": "gravel_floor ground"
+        }
+      ],
+      "runner": [],
+      "custom": [],
+      "accuracy": "Commanders sat on folding stools (shōgi) inside the camp curtains, a believable chair-height setting.",
+      "fixes": [
+        "Replace the chrysanthemum crest on the curtains and banners with the invented mon; the kit bans the imperial chrysanthemum.",
+        "Recolour to the kit palette."
+      ]
+    },
+    {
+      "civ": "japanese",
+      "item": "mid",
+      "summary": "Black pines (cards), castle walls reused",
+      "status": "kitbash",
+      "top": [
+        {
+          "id": "hk-pine",
+          "use": "Japanese black pines, baked to cards"
+        },
+        {
+          "id": "leartes-castle",
+          "use": "Plaster walls, ishigaki and gates (the Rook pick, reused)"
+        }
+      ],
+      "runner": [],
+      "custom": [],
+      "accuracy": "Pines fit the kit. Keep cherry blossom rare.",
+      "fixes": [
+        "The pines are 82k polys with no LODs: bake impostors.",
+        "Inspect the model itself; the RenderHub copy's preview is marked as AI-made."
+      ]
+    },
+    {
+      "civ": "japanese",
+      "item": "far",
+      "summary": "Leartes castle rendered, misty sky",
+      "status": "kitbash",
+      "top": [
+        {
+          "id": "leartes-castle",
+          "use": "Keep and castle town, rendered into a cubemap (reused)"
+        },
+        {
+          "id": "ph-sky-japanese",
+          "use": "Misty morning sky"
+        }
+      ],
+      "runner": [],
+      "custom": [],
+      "accuracy": "Keeps (tenshu) fit only from the 1570s (kit). The pack's tags mention Edo castles.",
+      "fixes": [
+        "Remove Edo-only details before rendering."
+      ]
+    },
+    {
+      "civ": "japanese",
+      "item": "board",
+      "summary": "In-house: hinoki and lacquer, ishigaki frame",
+      "status": "make",
+      "top": [
+        {
+          "id": "polyhaven-textures",
+          "use": "hinoki_planks or japanese_cedar_planks squares, lacquered_cherry_wood, japanese_stone_wall frame"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "Ishigaki frame"
+      ],
+      "accuracy": "Cedar and lacquer are kit materials.",
+      "fixes": []
+    },
+    {
+      "civ": "japanese",
+      "item": "ambience",
+      "summary": "Wind in pines, one temple-bell strike",
+      "status": "kitbash",
+      "top": [
+        {
+          "id": "sonniss-2026",
+          "use": "Wind-in-pines bed"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "A clean temple-bell (bonshō) strike with a long decay (record with permission, or license)"
+      ],
+      "accuracy": "Temple bells are struck from outside with a swinging log.",
+      "fixes": [
+        "Avoid recordings with chanting, crowds or loudspeakers."
+      ]
+    },
+    {
+      "civ": "japanese",
+      "item": "emblem",
+      "summary": "In-house invented mon",
+      "status": "make",
+      "top": [],
+      "runner": [],
+      "custom": [
+        "Invented mon in the traditional circle-framed style"
+      ],
+      "accuracy": "The kit allows only invented crests.",
+      "fixes": [
+        "Check the design against mon catalogues so it doesn't match a real clan."
+      ]
+    },
+    {
+      "civ": "japanese",
+      "item": "card",
+      "summary": "In-house; Yuji Syuku display font",
+      "status": "make",
+      "top": [
+        {
+          "id": "font-yuji-syuku",
+          "use": "Display font"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "Emblem, name, original blurb, six-piece render"
+      ],
+      "accuracy": "",
+      "fixes": []
+    },
+    {
+      "civ": "japanese",
+      "item": "music",
+      "summary": "Commission; taiko samples as input",
+      "status": "gap",
+      "top": [
+        {
+          "id": "sonica-taiko",
+          "use": "Taiko (already picked)"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "Commission: taiko, horagai, nohkan and biwa; shakuhachi only in the settle (kit)"
+      ],
+      "accuracy": "The shamisen arrived in the 1560s, late in the period.",
+      "fixes": [
+        "Use the shamisen sparingly, if at all."
+      ]
+    }
+  ],
+  "shared_items": [
+    {
+      "group": "Board and play",
+      "item": "bases",
+      "name": "White/Black piece bases",
+      "tier": 1,
+      "status": "make",
+      "why": "Both sides of a civ share its palette, so a piece's side has to read at 2 m.",
+      "top": [
+        {
+          "id": "polyhaven-textures",
+          "use": "marble_01 (white) and dark_wood (black)"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "One ring base per piece size"
+      ]
+    },
+    {
+      "group": "Board and play",
+      "item": "feedback",
+      "name": "Move feedback: hover outline, legal-move dots, capture rings, last-move and check highlights",
+      "tier": 1,
+      "status": "make",
+      "why": "Core chess readability.",
+      "top": [],
+      "runner": [
+        {
+          "id": "linework",
+          "use": "Mesh outlines for URP; VR support not stated, so test on Quest"
+        }
+      ],
+      "custom": [
+        "Inverted-hull outline shader and decal rings"
+      ]
+    },
+    {
+      "group": "Board and play",
+      "item": "board-sfx",
+      "name": "Neutral board sounds: lift, slide, place, capture, check, illegal move",
+      "tier": 1,
+      "status": "kitbash",
+      "why": "Neutral mode's 'generic board sound'. Replaces the placeholder thunk.",
+      "top": [
+        {
+          "id": "wooden-chess-sounds",
+          "use": "Wood board"
+        }
+      ],
+      "runner": [
+        {
+          "id": "ultimate-chess-sfx",
+          "use": "Fuller chess foley (contents unverified)"
+        }
+      ],
+      "custom": [
+        "Record stone (Aztec), lacquer (Japanese) and felt-and-leather (Mongol) variants"
+      ]
+    },
+    {
+      "group": "Board and play",
+      "item": "clock",
+      "name": "Clock readout on the board frame, with press, low-time and flag sounds",
+      "tier": 1,
+      "status": "make",
+      "why": "Timed games.",
+      "top": [],
+      "runner": [],
+      "custom": [
+        "Readout built into each board frame",
+        "Foley for press, low-time and flag"
+      ]
+    },
+    {
+      "group": "Board and play",
+      "item": "evalbar",
+      "name": "Eval bar on one board edge",
+      "tier": 1,
+      "status": "make",
+      "why": "Stockfish doc §8.",
+      "top": [],
+      "runner": [],
+      "custom": [
+        "Bar model and material"
+      ]
+    },
+    {
+      "group": "Board and play",
+      "item": "captured",
+      "name": "Captured-piece rows and promotion picker",
+      "tier": 1,
+      "status": "make",
+      "why": "Captures, and pawns promoting to civ models.",
+      "top": [],
+      "runner": [],
+      "custom": [
+        "Reuse the piece models at small scale"
+      ]
+    },
+    {
+      "group": "Board and play",
+      "item": "classic",
+      "name": "Classic chess set (optional)",
+      "tier": 2,
+      "status": "pick",
+      "why": "Tutorial, or players who want plain pieces.",
+      "top": [
+        {
+          "id": "polyhaven-chess",
+          "use": "Marble set; reduce from 76.9k tris"
+        }
+      ],
+      "runner": [],
+      "custom": []
+    },
+    {
+      "group": "Player",
+      "item": "hands",
+      "name": "Hands, controllers, grab poses",
+      "tier": 1,
+      "status": "pick",
+      "why": "Picking up pieces.",
+      "top": [
+        {
+          "id": "unity-xri-hands",
+          "use": "Works with the project's OpenXR setup"
+        }
+      ],
+      "runner": [
+        {
+          "id": "meta-isdk",
+          "use": "Needs Unity 6000.0.66f2+; the project is on 6000.0.23f1"
+        }
+      ],
+      "custom": []
+    },
+    {
+      "group": "Player",
+      "item": "haptics",
+      "name": "Haptic clips: grab, place, capture, check, UI tick",
+      "tier": 1,
+      "status": "pick",
+      "why": "Feedback.",
+      "top": [
+        {
+          "id": "unity-xri-hands",
+          "use": "Haptic impulses through OpenXR"
+        }
+      ],
+      "runner": [
+        {
+          "id": "meta-haptics",
+          "use": "Richer clips; needs the Meta XR feature group"
+        }
+      ],
+      "custom": []
+    },
+    {
+      "group": "Player",
+      "item": "ai-marker",
+      "name": "AI opponent marker: its civ banner and level",
+      "tier": 1,
+      "status": "make",
+      "why": "AI games.",
+      "top": [],
+      "runner": [],
+      "custom": [
+        "Banner from the emblem art, plus a level badge"
+      ]
+    },
+    {
+      "group": "UI",
+      "item": "screens",
+      "name": "Screens: main menu, civ select, match setup, in-match menu, results",
+      "tier": 1,
+      "status": "make",
+      "why": "Playing a match from start to finish.",
+      "top": [],
+      "runner": [],
+      "custom": [
+        "Match setup: AI level 1–7, time control, clip and eval-bar flags",
+        "In-match: resign, draw, settings (clipMode, evalBar, comfort, seat height)"
+      ]
+    },
+    {
+      "group": "UI",
+      "item": "ui-kit",
+      "name": "UI kit: panels, buttons, toggles, sliders",
+      "tier": 1,
+      "status": "make",
+      "why": "A consistent world-space UI.",
+      "top": [
+        {
+          "id": "meta-uiset",
+          "use": "Reference for VR sizing and states"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "uGUI world-space kit, skinned per civ"
+      ]
+    },
+    {
+      "group": "UI",
+      "item": "fonts",
+      "name": "Fonts: UI font plus 4 civ display fonts",
+      "tier": 1,
+      "status": "pick",
+      "why": "Readable UI and civ identity.",
+      "top": [
+        {
+          "id": "font-noto-sans",
+          "use": "UI and Aztec text"
+        },
+        {
+          "id": "font-texturina",
+          "use": "Britons"
+        },
+        {
+          "id": "font-noto-mongolian",
+          "use": "Mongols (pre-rendered titles)"
+        },
+        {
+          "id": "font-yuji-syuku",
+          "use": "Japanese"
+        }
+      ],
+      "runner": [],
+      "custom": []
+    },
+    {
+      "group": "UI",
+      "item": "icons-sfx",
+      "name": "Icons and UI sounds (hover, click, confirm, back, error)",
+      "tier": 1,
+      "status": "pick",
+      "why": "Menus and settings.",
+      "top": [
+        {
+          "id": "phosphor-icons",
+          "use": "Icon set"
+        },
+        {
+          "id": "ui-sfx-medieval",
+          "use": "Wood and stone clicks"
+        }
+      ],
+      "runner": [],
+      "custom": []
+    },
+    {
+      "group": "UI",
+      "item": "piece-icons",
+      "name": "24 piece icons",
+      "tier": 1,
+      "status": "make",
+      "why": "Captured rows, promotion picker, tutorial.",
+      "top": [],
+      "runner": [],
+      "custom": [
+        "Render from the piece models"
+      ]
+    },
+    {
+      "group": "UI",
+      "item": "credits",
+      "name": "Credits and licences screen",
+      "tier": 2,
+      "status": "make",
+      "why": "Stockfish GPLv3 notice, CC BY credits (Tenochtitlan), asset credits.",
+      "top": [],
+      "runner": [],
+      "custom": [
+        "Generated from Game/CREDITS.md"
+      ]
+    },
+    {
+      "group": "Audio tech",
+      "item": "spatial",
+      "name": "Spatialiser and outdoor reverb",
+      "tier": 1,
+      "status": "pick",
+      "why": "VR rule: audio is spatialised at the piece.",
+      "top": [
+        {
+          "id": "meta-audio",
+          "use": "Quest-native; ambisonic beds"
+        }
+      ],
+      "runner": [
+        {
+          "id": "steam-audio",
+          "use": "If the frozen Meta SDK becomes a problem"
+        }
+      ],
+      "custom": []
+    },
+    {
+      "group": "Rendering",
+      "item": "shaders",
+      "name": "URP shaders for Quest: water, foliage wind, terrain blend",
+      "tier": 1,
+      "status": "kitbash",
+      "why": "The environments. URP arrives with the final art.",
+      "top": [
+        {
+          "id": "stylized-water-3",
+          "use": "Aztec lake and canals; test on Quest early"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "Foliage wind and terrain blend in Shader Graph"
+      ]
+    },
+    {
+      "group": "Passthrough",
+      "item": "passthrough",
+      "name": "Table detection, board on a stand, shadow catcher, quieter mix",
+      "tier": 2,
+      "status": "kitbash",
+      "why": "The passthrough mode you asked for.",
+      "top": [
+        {
+          "id": "unity-meta-openxr",
+          "use": "Finds the player's real table"
+        }
+      ],
+      "runner": [],
+      "custom": [
+        "Board-on-stand model",
+        "Shadow-catcher material",
+        "Quieter ambient mix"
+      ]
+    },
+    {
+      "group": "Endgame",
+      "item": "endgame",
+      "name": "Checkmate, stalemate, draw and resign sequences",
+      "tier": 2,
+      "status": "gap",
+      "why": "Clip README §3 leaves these to be planned separately.",
+      "top": [],
+      "runner": [],
+      "custom": [
+        "Design first, then source: the king's final defeat, a victory flourish, results stingers"
+      ]
+    },
+    {
+      "group": "Onboarding",
+      "item": "tutorial",
+      "name": "Tutorial: grabbing, moving, clip modes",
+      "tier": 2,
+      "status": "make",
+      "why": "First run.",
+      "top": [],
+      "runner": [],
+      "custom": [
+        "Built from the feedback and UI assets"
+      ]
+    },
+    {
+      "group": "Ship",
+      "item": "store",
+      "name": "Logo, icon, store art, screenshots, trailer",
+      "tier": 2,
+      "status": "kitbash",
+      "why": "Meta Horizon Store submission.",
+      "top": [],
+      "runner": [],
+      "custom": [
+        "Commission the logo",
+        "Render cover art and screenshots in-engine",
+        "Capture the trailer on device"
+      ]
+    }
+  ],
+  "online": [
+    "Opponent avatar",
+    "name plates",
+    "lobby and invites",
+    "voice-chat indicators",
+    "rich-presence images",
+    "reactions"
+  ],
+  "not_recommended": [
+    {
+      "name": "Spoken lines in period languages",
+      "why": "Not in the design, and a high accuracy risk."
+    }
+  ],
+  "store_art": [
+    {
+      "asset": "Hero cover",
+      "size": "3000 × 900 (10:3)",
+      "rules": "24-bit PNG; same design as the covers"
+    },
+    {
+      "asset": "Cover, landscape",
+      "size": "2560 × 1440",
+      "rules": "24-bit PNG; exact title in the safe area"
+    },
+    {
+      "asset": "Cover, square",
+      "size": "1440 × 1440",
+      "rules": "24-bit PNG"
+    },
+    {
+      "asset": "Cover, portrait",
+      "size": "1008 × 1440",
+      "rules": "24-bit PNG"
+    },
+    {
+      "asset": "Mini landscape",
+      "size": "1080 × 360",
+      "rules": "24-bit PNG"
+    },
+    {
+      "asset": "Logo (optional)",
+      "size": "up to 9000 × 1440",
+      "rules": "32-bit PNG, transparent"
+    },
+    {
+      "asset": "Icon",
+      "size": "512 × 512",
+      "rules": "Square corners, solid fill"
+    },
+    {
+      "asset": "Spatialized icon",
+      "size": "180 × 180",
+      "rules": "Transparent foreground plus a background layer"
+    },
+    {
+      "asset": "Screenshots",
+      "size": "5 × 2560 × 1440",
+      "rules": "Gameplay from the player's view; no text"
+    },
+    {
+      "asset": "Trailer",
+      "size": "1080p–2K, 30 s – 2 min",
+      "rules": "MP4, H.264/AAC; in-game footage only"
+    },
+    {
+      "asset": "Trailer cover",
+      "size": "2560 × 1440",
+      "rules": "24-bit PNG"
+    },
+    {
+      "asset": "360 preview (optional)",
+      "size": "cubestrip 12288 × 2048",
+      "rules": "≤ 2.3 MB"
+    }
+  ]
+}

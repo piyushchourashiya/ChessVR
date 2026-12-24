@@ -2,7 +2,8 @@
     "name": "ChessVR.Tests.PlayMode",
     "rootNamespace": "ChessVR.Tests",
     "references": [
-        "ChessVR.Runtime",
+        "ChessVR.Clips",
+        "ChessVR.Greybox",
         "UnityEngine.TestRunner",
         "UnityEditor.TestRunner"
     ],

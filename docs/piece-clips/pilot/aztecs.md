@@ -9,7 +9,7 @@ This is the pilot's **"no horses"** test case. The Knight has to work without ca
 | Field | Value |
 |---|---|
 | **Period** | c. 1428–1519, from the Triple Alliance to just before Spanish contact. No European material at all |
-| **Civ reference** | [Aztecs](../../aoe2-de-civilisations.md#aztecs) · region group: The Americas |
+| **Civ reference** | [Aztecs](../../reference/aoe2-de-civilisations.md#aztecs) · region group: The Americas |
 | **Palette** | Turquoise `#1A9E8F`, quetzal green `#2E7D32`, accent cochineal red `#B0182F` with gold. White and black sides differ in feather colours |
 | **Materials** | Quilted cotton armour, feathers, obsidian, basalt, painted stucco, reed |
 | **Architecture motif** | Causeways and canals of Tenochtitlan. The twin-shrine pyramid appears **only in the distant backdrop** |
@@ -39,7 +39,7 @@ This is the pilot's **"no horses"** test case. The Knight has to work without ca
 
 **Concept:** The ruler of Tenochtitlan in a feathered cloak and the turquoise diadem, walking one stately step.
 **Base behaviour:** `king.stride`
-**Reference:** [Aztecs: Historical background, Campaigns (Montezuma)](../../aoe2-de-civilisations.md#aztecs)
+**Reference:** [Aztecs: Historical background, Campaigns (Montezuma)](../../reference/aoe2-de-civilisations.md#aztecs)
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|
@@ -61,7 +61,7 @@ This is the pilot's **"no horses"** test case. The Knight has to work without ca
 
 **Concept:** A warrior of the jaguar order in a jaguar-pelt suit who crosses the board in powerful pounces.
 **Base behaviour:** `queen.surge`
-**Reference:** [Aztecs: Unique unit, Focus (infantry)](../../aoe2-de-civilisations.md#aztecs)
+**Reference:** [Aztecs: Unique unit, Focus (infantry)](../../reference/aoe2-de-civilisations.md#aztecs)
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|
@@ -83,7 +83,7 @@ This is the pilot's **"no horses"** test case. The Knight has to work without ca
 
 **Concept:** A large dugout war canoe (*acalli*) with a wall of feathered shields, gliding on a shimmer of lake water.
 **Base behaviour:** `rook.slide`
-**Reference:** [Aztecs: Historical background (Tenochtitlan on Lake Texcoco)](../../aoe2-de-civilisations.md#aztecs)
+**Reference:** [Aztecs: Historical background (Tenochtitlan on Lake Texcoco)](../../reference/aoe2-de-civilisations.md#aztecs)
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|
@@ -105,7 +105,7 @@ This is the pilot's **"no horses"** test case. The Knight has to work without ca
 
 **Concept:** A priest-scholar swinging a long-handled censer (*tlemaitl*) that leaves a copal smoke trail. No sacrifice imagery.
 **Base behaviour:** `bishop.glide`
-**Reference:** [Aztecs: Focus (monks), Bonuses (Monks gain HP)](../../aoe2-de-civilisations.md#aztecs)
+**Reference:** [Aztecs: Focus (monks), Bonuses (Monks gain HP)](../../reference/aoe2-de-civilisations.md#aztecs)
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|
@@ -127,7 +127,7 @@ This is the pilot's **"no horses"** test case. The Knight has to work without ca
 
 **Concept:** A warrior of the eagle order in an eagle-head helmet who leaps the L with feathered arms spread like wings.
 **Base behaviour:** `knight.leap` (on-foot variant: the same arc, with a crouch-jump take-off and a landing roll)
-**Reference:** [Aztecs: Note (no cavalry)](../../aoe2-de-civilisations.md#aztecs), plus the eagle warrior order
+**Reference:** [Aztecs: Note (no cavalry)](../../reference/aoe2-de-civilisations.md#aztecs), plus the eagle warrior order
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|
@@ -149,7 +149,7 @@ This is the pilot's **"no horses"** test case. The Knight has to work without ca
 
 **Concept:** A commoner warrior in quilted cotton armour with a *macuahuitl* and a *chimalli* shield. Taking captives is how he rises in rank.
 **Base behaviour:** `pawn.step`
-**Reference:** [Aztecs: Focus (infantry), Bonuses (military units train faster)](../../aoe2-de-civilisations.md#aztecs)
+**Reference:** [Aztecs: Focus (infantry), Bonuses (military units train faster)](../../reference/aoe2-de-civilisations.md#aztecs)
 
 | Variant | Wind-up 0–1 s | Travel 1–4 s | Settle 4–5 s |
 |---|---|---|---|

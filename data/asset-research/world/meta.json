@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/meta.schema.json",
+  "as_of": "2026-11-27",
+  "music_commission": {
+    "minutes": 25,
+    "usd_per_minute_low": 407,
+    "usd_per_minute_high": 618,
+    "source": "GameSoundCon 2025 survey: indie median (low) and average (high) per finished minute"
+  }
+}

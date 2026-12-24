@@ -1,0 +1,125 @@
+{
+  "$schema": "../../schema/review.schema.json",
+  "flags": [
+    {
+      "scope": "all civs",
+      "text": "Seated VR needs the board at chair height, but Mongol, Aztec and Japanese people mostly sat low or on the floor. The near-field picks give each civ a raised setting: a dais, a platform with an icpalli, camp stools."
+    },
+    {
+      "scope": "britons",
+      "text": "The far-off church bell should be a single tolled bell. Change ringing began in the late 16th or early 17th century."
+    },
+    {
+      "scope": "britons",
+      "text": "Leave the hedgerow pack's cotoneaster out; it's a 19th-century garden introduction."
+    },
+    {
+      "scope": "britons",
+      "text": "The kit's plain three lions simplify the royal arms, which Edward III quartered with France from 1340."
+    },
+    {
+      "scope": "mongols",
+      "text": "The yurt pack's Turkish coffee set and balbal statues don't belong in a 13th-century Mongol camp."
+    },
+    {
+      "scope": "mongols",
+      "text": "Titles in traditional Mongolian script only; Cyrillic came in the 1940s."
+    },
+    {
+      "scope": "aztecs",
+      "text": "Ahuejote willows edge the chinampas; maize should look like varied landraces, not a modern field."
+    },
+    {
+      "scope": "aztecs",
+      "text": "No skull 'death whistle' in the music, and no tropical lowland birds in the ambience."
+    },
+    {
+      "scope": "japanese",
+      "text": "The war-camp pack's crest is a chrysanthemum, which the kit bans. Replace it with the invented mon."
+    },
+    {
+      "scope": "japanese",
+      "text": "The kit's raked gravel belongs to temple and residence gardens; a castle courtyard may want plain gravel. Check the dates of stone lanterns too."
+    },
+    {
+      "scope": "store art",
+      "text": "No Age of Empires names, fonts or look (clip README §7)."
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "Music: 17 cues, about 25 minutes",
+      "route": "Commission one composer with period-instrument session players per civ; the estimate is in §7."
+    },
+    {
+      "gap": "Emblem artwork (4 civs)",
+      "route": "Draw in-house, or commission an illustrator, from the kit descriptions and sources."
+    },
+    {
+      "gap": "Aztec near field: platform, petate, icpalli",
+      "route": "Simple custom models from codex drawings."
+    },
+    {
+      "gap": "Ahuejote willows",
+      "route": "Adapt a columnar willow or poplar model."
+    },
+    {
+      "gap": "Temple-bell and church-bell recordings",
+      "route": "Record with permission, or license clean single strikes."
+    },
+    {
+      "gap": "Stone, lacquer and felt board foley",
+      "route": "Record on the real materials."
+    },
+    {
+      "gap": "Endgame sequences",
+      "route": "Design first (clip README §3), then source."
+    },
+    {
+      "gap": "Game logo",
+      "route": "Commission; get quotes."
+    }
+  ],
+  "rejected": [
+    {
+      "name": "Steppe Nomad Camp (TOPRAKLIK, Fab)",
+      "url": "https://www.fab.com/listings/625d0854-7929-434a-84ed-9e6dfdee4ce5",
+      "why": "Flagged 'Generated with AI' on Fab; Turkic styling (kilim, turned-leg table, balbal)"
+    },
+    {
+      "name": "Japanese-Style Music Collection (Unity)",
+      "url": "https://assetstore.unity.com/packages/audio/music/world/japanese-style-music-collection-155603",
+      "why": "Electronica and piano; not period"
+    },
+    {
+      "name": "Modular Japanese Village – Edo style (Nimikko, Fab)",
+      "url": "https://www.fab.com/listings/a3985312-9235-4c59-aa70-6a2b8f29ea09",
+      "why": "Edo period by design"
+    },
+    {
+      "name": "Feudal Japanese Village Environment (Leartes, Fab)",
+      "url": "https://www.fab.com/listings/64e34d42-ef01-4a3c-a20c-4892cf3fafd1",
+      "why": "Shrine and cherry-blossom village with Edo tags"
+    },
+    {
+      "name": "Samurai Town Asset Pack (LowPolyBoy, Fab)",
+      "url": "https://www.fab.com/listings/605f35be-32a9-4fb3-9166-138fd03e6d78",
+      "why": "Low-poly gradient style; doesn't match the photoreal pieces"
+    },
+    {
+      "name": "Templo Mayor LiDAR scan (CyArk, Open Heritage 3D)",
+      "url": "https://openheritage3d.org/project/w47s-yq72",
+      "why": "CC BY-NC-SA: non-commercial only"
+    },
+    {
+      "name": "Stipa gigantea feather grass (3DGardenPlants, Fab)",
+      "url": "https://www.fab.com/listings/7ac36515-15a9-42cd-a1ab-56fd13ebc1f0",
+      "why": "A 2 m Iberian ornamental; wrong species and scale for Mongolia"
+    },
+    {
+      "name": "Xeno-canto and Macaulay Library bird recordings",
+      "url": "https://xeno-canto.org/71012",
+      "why": "Mostly non-commercial or research licences"
+    }
+  ]
+}
